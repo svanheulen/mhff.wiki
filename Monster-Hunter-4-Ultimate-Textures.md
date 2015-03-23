@@ -21,7 +21,7 @@ bit[3] padding;
 
 The width, height and unknown5 are left shifted by the value in size_shift. The mipmap_count is the number of mipmaps in the texture including the main image and it is multiplied by the value in unknown3.
 
-The value in unknown1 is checked to see if it's 0x40, 0x80 or 0x100, and the value in unknown2 is checked to see if the value is 6.
+The value in unknown1 is checked to see if it's 0x40, 0x80 or 0x100, and the value in unknown2 is checked to see if it's 6.
 
 After that there are a number of 32bit integers equal to the mipmap_count that give the offsets of each mipmap in the file. And after that is the actual pixel data.
 
