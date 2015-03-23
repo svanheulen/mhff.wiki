@@ -27,7 +27,7 @@ After that there are a number of 32bit integers equal to the mipmap_count that g
 
 ## Pixel Data
 
-There seem to be many different pixel formats, and I believe the unknown4 value in the header indicates the format. It's possible that they include ETC and/or S3TC/DXTC.
+There seems to be many different pixel formats, and I believe the unknown4 value in the header indicates the format. It's possible that they include ETC and/or S3TC/DXTC.
 
 ## Code
 
