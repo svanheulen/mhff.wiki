@@ -2,7 +2,8 @@
 
 ## Header Format
 
-```char[4] magic = "TEX\x00";
+```C
+char[4] magic = "TEX\x00";
 bit[12] constant = 0xA5;
 bit[12] unknown1;
 bit[4] size_shift;
@@ -15,7 +16,8 @@ bit[13] height;
 bit[8] unknown3;
 bit[8] unknown4;
 bit[13] unknown5;
-bit[3] padding;```
+bit[3] padding;
+```
 
 The width, height and unknown5 are left shifted by the value in size_shift. The mipmap_count is the number of mipmaps in the texture including the main image and it is multiplied by the value in unknown3.
 
