@@ -31,4 +31,4 @@ There seem to be many different pixel formats, and I believe the unknown4 value 
 
 ## Code
 
-Looking at the disassembled code for Monster Hunter 4G, the code that parses the TEX header can be found at 0x00B9945C
+Looking at the disassembled code for Monster Hunter 4G, the function that parses the TEX header starts at 0x00B9945C
