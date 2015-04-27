@@ -1,7 +1,7 @@
 ## Header Format
 
 ```C
-char[4] magic = "MOD\x00";
+char magic[4] = "MOD\x00";
 short constant = 0xE6;
 short bone_count;
 short mesh_count;
