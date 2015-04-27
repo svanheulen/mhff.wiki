@@ -1,5 +1,3 @@
-# Monster Hunter 4 Ultimate Textures
-
 ## Header Format
 
 ```C
