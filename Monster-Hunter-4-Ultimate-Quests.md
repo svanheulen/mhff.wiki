@@ -7,7 +7,7 @@ int reward_box1_offset;
 int reward_box2_offset;
 int reward_box3_offset;
 int boss_offset;
-int unknown_offset;
+int monster_offset;
 int unknown_offset;
 char boss_stats_1[8];
 char boss_stats_2[8];
@@ -32,14 +32,17 @@ char locale;
 char terms1;
 char terms2;
 char unknown;
-int total_boss_count;
+int main_quest_count;
+int main_quest1_type;
+short main_quest1_id;
+short main_quest1_count;
+int main_quest2_type;
+short main_quest2_id;
+short main_quest2_count;
+int sub_quest_type;
+short sub_quest_id;
+short sub_quest_count;
 int unknown;
-short boss1_id;
-short boss1_count;
-int unknown;
-short boss2_id;
-short boss2_count;
-int unknown[3];
 short boss_icons[5];
 short unknown;
 int unknown[3];
@@ -53,7 +56,7 @@ short unknown;
 int supply_items_offset;
 ```
 
-@ suppy items offset
+@ supply items offset
 ```C
 short item_id;
 short count;
@@ -74,6 +77,39 @@ short item_id;
 short count;
 ```
 
+@ boss offset
+```C
+int boss_group_offset;
+```
+
+@ boss group offset
+```C
+int boss_type;
+int unknown[3];
+float unknown[3];
+int unknown[3];
+```
+
+@ monster offset
+```C
+int areas_offset;
+...
+```
+
+@ areas offset
+```C
+int monster_group_offset;
+...
+```
+
+@ monster group offset
+```C
+int monster_type;
+int unknown[3];
+float unknown[3];
+int unknown[3];
+```
+
 @ text offset
 ```C
 int language1_offset;
@@ -91,5 +127,5 @@ int failure_offset;
 int summary_offset;
 int main_monsters_offset;
 int client_offset;
-int subquest_offset;
+int sub_quest_offset;
 ```
