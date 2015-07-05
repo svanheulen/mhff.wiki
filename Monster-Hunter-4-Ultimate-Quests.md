@@ -8,7 +8,7 @@ int reward_box2_offset;
 int reward_box3_offset;
 int boss_offset;
 int monster_offset;
-int unknown_offset;
+int intruder_offset;
 char boss_stats_1[8];
 char boss_stats_2[8];
 char boss_stats_3[8];
@@ -17,7 +17,7 @@ char boss_stats_5[8];
 char monster_stats[8];
 int unknown[4];
 int hr_points;
-int unknown;
+int hr_points_penalty;
 int sub_hr_points;
 int unknown[8];
 int flags;
@@ -26,7 +26,7 @@ int reward;
 int penalty;
 int sub_reward;
 int time;
-int unknown;
+int intruder_probability;
 int text_offset;
 short id;
 short stars;
@@ -56,6 +56,8 @@ char id;
 char count;
 short unknown;
 int supply_items_offset;
+int delivery_condition;
+int delivery_offset;
 ```
 
 @ supply items offset
@@ -87,8 +89,15 @@ int boss_group_offset;
 @ boss group offset
 ```C
 int boss_type;
-int unknown[3];
-float unknown[3];
+int spawn_quantity;
+char spawn_condition;
+char spawn_area;
+char unknown;
+char size_related1;
+char size_related2;
+char unknown;
+char frenzy;
+float coordinates[3];
 int unknown[3];
 ```
 
