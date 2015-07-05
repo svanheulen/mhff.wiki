@@ -107,6 +107,26 @@ int areas_offset;
 ...
 ```
 
+@ intruder offset
+```C
+int probability;
+int boss_type;
+int spawn_quantity;
+char unknown;
+int spawn_area;
+int unknown[6];
+```
+
+@ boss / monster stats
+```C
+short size_percentage;
+char size_variation;
+char health;
+char attack;
+char defense;
+char stamina;
+char unknown;
+
 @ areas offset
 ```C
 int monster_group_offset;
