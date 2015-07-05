@@ -126,6 +126,7 @@ char attack;
 char defense;
 char stamina;
 char unknown;
+```
 
 @ areas offset
 ```C
