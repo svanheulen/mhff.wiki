@@ -95,7 +95,7 @@ char spawn_area;
 char unknown;
 char size_related1;
 char size_related2;
-char unknown;
+char unknown[2];
 char frenzy;
 float coordinates[3];
 int unknown[3];
