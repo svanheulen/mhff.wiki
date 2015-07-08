@@ -137,7 +137,10 @@ int monster_group_offset;
 @ monster group offset
 ```C
 int monster_type;
-int unknown[3];
+int monster_quantity;
+char spawn_condition;
+char spawn_area;
+char unknown[6];
 float unknown[3];
 int unknown[3];
 ```
