@@ -44,7 +44,7 @@ short main_quest2_count;
 int sub_quest_type;
 short sub_quest_id;
 short sub_quest_count;
-int unknown;
+int challenge_quest_offset;
 short boss_icons[5];
 short unknown;
 int unknown[3];
@@ -143,6 +143,11 @@ char spawn_area;
 char unknown[6];
 float unknown[3];
 int unknown[3];
+```
+
+@ challenge quest offset
+```C
+int unknown[64];
 ```
 
 @ text offset
