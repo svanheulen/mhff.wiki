@@ -147,7 +147,18 @@ int unknown[3];
 
 @ challenge quest offset
 ```C
-int unknown[64];
+int unknown[7];
+char weapon[28];
+char chest[28];
+char waist[28];
+char arms[28];
+char legs[28];
+char head[28];
+char talisman[28];
+int unknown;
+short item_id;
+short count;
+...
 ```
 
 @ text offset
