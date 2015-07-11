@@ -50,7 +50,6 @@ short sub_quest_count;
 int challenge_quest_offset;
 short boss_icons[5];
 short unknown;
-int unknown[3];
 ```
 
 @ supply box offset
