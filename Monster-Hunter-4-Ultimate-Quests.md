@@ -183,3 +183,8 @@ int main_monsters_offset;
 int client_offset;
 int sub_quest_offset;
 ```
+
+@ title offset
+```C
+short[32] title; // Each short represents a Unicode character
+```
