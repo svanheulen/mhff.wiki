@@ -2,7 +2,8 @@
 int flags_offset;
 int magic;
 int supply_box_offset;
-int unknown[4];
+int unknown; // something to do with sub quests
+int unknown[3];
 int reward_box1_offset;
 int reward_box2_offset;
 int reward_box3_offset;
