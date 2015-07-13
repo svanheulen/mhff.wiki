@@ -3,17 +3,17 @@ Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to the flags in this header
 0004|4|Magic string "v005"
-0008|4|Offset to [supply box section](#supply-boxes)
+0008|4|Offset to [supply boxes](#supply-boxes)
 000C|4|Unknown (sub quest related)
 0010|4|Unknown
 0014|4|Unknown
 0018|4|Unknown
-001C|4|Offset to main reward box section
-0020|4|Offset to unknown reward box section
-0024|4|Offset to sub reward box section
-0028|4|Offset to large monster section
-002C|4|Offset to small monster section
-0030|4|Offset to intruder monster section
+001C|4|Offset to main [reward box](#reward-boxes)
+0020|4|Offset to unknown [reward box](#reward-boxes)
+0024|4|Offset to sub [reward box](#reward-boxes)
+0028|4|Offset to [large monsters](#large-monsters)
+002C|4|Offset to small monsters
+0030|4|Offset to intruder monsters
 0034|8|Large monster stats
 003C|8|Large monster stats
 0044|8|Large monster stats
@@ -42,7 +42,7 @@ Offset (Hex)|Size|Description
 00B0|4|Sub reward
 00B4|4|Time in minutes
 00B8|4|Probability of intruder monster
-00BC|4|Offset to text section
+00BC|4|Offset to text
 00C0|2|ID
 00C2|2|Star ranking
 00C4|1|Map
@@ -73,48 +73,53 @@ Offset (Hex)|Size|Description
 0000|1|Supply box ID
 0001|1|Number of slots in the supply box
 0002|2|Unknown
-0004|4|Offset to supply box items
+0004|4|Offset to [supply box items](#supply-box-items)
 
-@ supply items offset
-```C
-short item_id;
-short count;
-```
+#Supply Box Items
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|2|Item ID
+0002|2|Item count
 
-@ reward box offset
-```C
-char unknown;
-char unknown;
-short unknown;
-int reward_items_offset;
-```
+#Reward Boxes
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|1|Unknown
+0001|1|Unknown
+0002|2|Unknown
+0004|4|Offset to [reward box items](#reward-box-items)
 
-@ reward items offset
-```C
-short chance;
-short item_id;
-short count;
-```
+#Reward Box Items
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|2|Probability of item
+0002|2|Item ID
+0004|2|Item count
 
-@ boss offset
-```C
-int boss_group_offset;
-```
+#Large Monsters
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Offset to [large monster definitions](#large-monster-definitions)
 
-@ boss group offset
-```C
-int boss_type;
-int spawn_quantity;
-char spawn_condition;
-char spawn_area;
-char unknown;
-char size_related1;
-char size_related2;
-char unknown[2];
-char frenzy;
-float coordinates[3];
-int unknown[3];
-```
+#Large Monster Definitions
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Large monster ID
+0004|4|Spawn count
+0008|1|Spawn condition
+0009|1|Spawn map area
+000A|1|Unknown
+000B|1|Unknown (size related)
+000C|1|Unknown (size related)
+000D|1|Unknown
+000E|1|Unknown
+000F|1|Frenzy status
+0010|4|Floating point X position
+0014|4|Floating point Y position
+0018|4|Floating point Z position
+001C|4|Unknown
+0020|4|Unknown
+0024|4|Unknown
 
 @ monster offset
 ```C
