@@ -1,4 +1,4 @@
-#MIB Header
+##MIB Header
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to the flags in this header
@@ -62,7 +62,7 @@ Offset (Hex)|Size|Description
 00DC|4|Sub objective type
 00E0|2|Sub objective ID
 00E2|2|Sub objective count
-00E4|4|Offset to equipment/items presets
+00E4|4|Offset to [equipment/items presets](#equipmentitems-presets)
 00E8|2|Objective icon ID
 00EA|2|Objective icon ID
 00EC|2|Objective icon ID
@@ -70,7 +70,9 @@ Offset (Hex)|Size|Description
 00F0|2|Objective icon ID
 00F2|2|Unknown
 
-#Supply Boxes
+##Supply Boxes
+There will be a number of these structures until one with 0xFF as the ID marks the end.
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1|Supply box ID
@@ -78,13 +80,15 @@ Offset (Hex)|Size|Description
 0002|2|Unknown
 0004|4|Offset to [supply box items](#supply-box-items)
 
-#Supply Box Items
+##Supply Box Items
+There will be as many of these structures as are specified in the [supply box](#supply-boxes) that points here.
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|2|Item ID
 0002|2|Item count
 
-#Reward Boxes
+##Reward Boxes
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1|Unknown
@@ -92,19 +96,23 @@ Offset (Hex)|Size|Description
 0002|2|Unknown
 0004|4|Offset to [reward box items](#reward-box-items)
 
-#Reward Box Items
+##Reward Box Items
+There will be a number of these structures until you find a probability of 0xFFFF
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|2|Probability of item
 0002|2|Item ID
 0004|2|Item count
 
-#Large Monsters
+##Large Monsters
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to [large monster definitions](#large-monster-definitions)
 
-#Large Monster Definitions
+##Large Monster Definitions
+There will be a number of these structures until there is one with 0xFFFFFFFF as the monster ID.
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Large monster ID
@@ -124,19 +132,23 @@ Offset (Hex)|Size|Description
 0020|4|Unknown
 0024|4|Unknown
 
-#Small Monsters
+##Small Monsters
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to [small monster areas](#small-monster-areas)
 0004|4|Unknown (duplicate)
 0008|4|Unknown (duplicate)
 
-#Small Monster Areas
+##Small Monster Areas
+There should be as many of these as there are areas on the map used.
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to [small monster definitions]($small-monster-definitions)
 
-#Small Monster Definitions
+##Small Monster Definitions
+There will be a number of these structures until there is one with 0xFFFFFFFF as the monster ID.
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Small monster ID
@@ -156,7 +168,9 @@ Offset (Hex)|Size|Description
 0020|4|Unknown
 0024|4|Unknown
 
-#Intruder Monsters
+##Intruder Monsters
+There will be a number of these structures until there is one with 0xFFFF as the probability.
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Probability of intruder monster
@@ -177,7 +191,7 @@ Offset (Hex)|Size|Description
 0024|4|Unknown
 0028|4|Unknown
 
-#Monster Stats
+##Monster Stats
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|2|Size percentage
@@ -188,7 +202,7 @@ Offset (Hex)|Size|Description
 0006|1|Stamina
 0007|1|Unknown
 
-#Text Languages
+##Text Languages
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to English/Japanese/Korean [text](#text)
@@ -197,7 +211,9 @@ Offset (Hex)|Size|Description
 000C|4|Offset to German [text](#text)
 0010|4|Offset to Italian [text](#text)
 
-#Text
+##Text
+All of these offsets will point to a null terminated UTF-16 string.
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to title string
@@ -208,7 +224,7 @@ Offset (Hex)|Size|Description
 0014|4|Offset to client string
 0018|4|Offset to sub quest string
 
-#Equipment/Items Presets
+##Equipment/Items Presets
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown
