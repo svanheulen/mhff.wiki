@@ -29,7 +29,10 @@ Offset (Hex)|Size|Description
 007C|4|Sub hunter rank points
 0080|4|Unknown
 0084|4|Unknown
-0088|4|Unknown (rank related)
+0088|1|Unknown
+0089|1|Unknown
+008A|1|Carve Table (00=Arena, 01=LR, 02=HR, 03=G)
+008B|1|Unknown 
 008C|4|Unknown
 0090|4|Unknown
 0094|4|Unknown
