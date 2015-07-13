@@ -12,14 +12,14 @@ Offset (Hex)|Size|Description
 0020|4|Offset to unknown [reward box](#reward-boxes)
 0024|4|Offset to sub [reward box](#reward-boxes)
 0028|4|Offset to [large monsters](#large-monsters)
-002C|4|Offset to small monsters
-0030|4|Offset to intruder monsters
-0034|8|Large monster stats
-003C|8|Large monster stats
-0044|8|Large monster stats
-004C|8|Large monster stats
-0054|8|Large monster stats
-005C|8|Small monster stats
+002C|4|Offset to [small monsters](#small-monsters)
+0030|4|Offset to [intruder monsters](#intruder-monsters)
+0034|8|Large [monster stats](#monster-stats)
+003C|8|Large [monster stats](#monster-stats)
+0044|8|Large [monster stats](#monster-stats)
+004C|8|Large [monster stats](#monster-stats)
+0054|8|Large [monster stats](#monster-stats)
+005C|8|Small [monster stats](#monster-stats)
 0064|4|Unknown
 0068|4|Unknown
 006C|4|Unknown
@@ -32,7 +32,7 @@ Offset (Hex)|Size|Description
 0088|1|Unknown
 0089|1|Unknown
 008A|1|Carve Table (00=Arena, 01=LR, 02=HR, 03=G)
-008B|1|Unknown 
+008B|1|Unknown
 008C|4|Unknown
 0090|4|Unknown
 0094|4|Unknown
@@ -41,16 +41,16 @@ Offset (Hex)|Size|Description
 00A0|4|Flags
 00A4|4|Posting fee
 00A8|4|Main reward
-00AC|4|Main reward cart penalty
+00AC|4|Main reward death penalty
 00B0|4|Sub reward
 00B4|4|Time in minutes
 00B8|4|Probability of intruder monster
-00BC|4|Offset to text
+00BC|4|Offset to [text languages](#text-languages)
 00C0|2|ID
 00C2|2|Star ranking
 00C4|1|Map
-00C5|1|Requirement to join
-00C6|1|Requirement to join
+00C5|1|Requirement to post/join
+00C6|1|Requirement to post/join
 00C7|1|Unknown
 00C8|4|Unknown
 00CC|4|Main objective type
@@ -62,7 +62,7 @@ Offset (Hex)|Size|Description
 00DC|4|Sub objective type
 00E0|2|Sub objective ID
 00E2|2|Sub objective count
-00E4|4|Offset to armor/item presets
+00E4|4|Offset to equipment/items presets
 00E8|2|Objective icon ID
 00EA|2|Objective icon ID
 00EC|2|Objective icon ID
@@ -124,87 +124,109 @@ Offset (Hex)|Size|Description
 0020|4|Unknown
 0024|4|Unknown
 
-@ monster offset
-```C
-int areas_offset;
-...
-```
+#Small Monsters
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Offset to [small monster areas](#small-monster-areas)
+0004|4|Unknown (duplicate)
+0008|4|Unknown (duplicate)
 
-@ intruder offset
-```C
-int probability;
-int boss_type;
-int spawn_quantity;
-char unknown;
-int spawn_area;
-int unknown[6];
-```
+#Small Monster Areas
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Offset to [small monster definitions]($small-monster-definitions)
 
-@ boss / monster stats
-```C
-short size_percentage;
-char size_variation;
-char health;
-char attack;
-char defense;
-char stamina;
-char unknown;
-```
+#Small Monster Definitions
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Small monster ID
+0004|4|Spawn count
+0008|1|Spawn condition
+0009|1|Spawn map area
+000A|1|Unknown
+000B|1|Unknown
+000C|1|Unknown
+000D|1|Unknown
+000E|1|Unknown
+000F|1|Unknown
+0010|4|Floating point X position
+0014|4|Floating point Y position
+0018|4|Floating point Z position
+001C|4|Unknown
+0020|4|Unknown
+0024|4|Unknown
 
-@ areas offset
-```C
-int monster_group_offset;
-...
-```
+#Intruder Monsters
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Probability of intruder monster
+0004|4|Large monster ID
+0008|4|Spawn count
+000C|1|Spawn condition
+000D|1|Spawn map area
+000E|1|Unknown
+000F|1|Unknown (size related)
+0010|1|Unknown (size related)
+0011|1|Unknown
+0012|1|Unknown
+0013|1|Frenzy status
+0014|4|Floating point X position
+0018|4|Floating point Y position
+001C|4|Floating point Z position
+0020|4|Unknown
+0024|4|Unknown
+0028|4|Unknown
 
-@ monster group offset
-```C
-int monster_type;
-int monster_quantity;
-char spawn_condition;
-char spawn_area;
-char unknown[6];
-float unknown[3];
-int unknown[3];
-```
+#Monster Stats
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|2|Size percentage
+0002|1|Size variation
+0003|1|Health
+0004|1|Attack
+0005|1|Defense
+0006|1|Stamina
+0007|1|Unknown
 
-@ challenge quest offset
-```C
-int unknown[7];
-char weapon[28];
-char chest[28];
-char waist[28];
-char arms[28];
-char legs[28];
-char head[28];
-char talisman[28];
-int unknown;
-short item_id;
-short count;
-...
-```
+#Text Languages
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Offset to English/Japanese/Korean [text](#text)
+0004|4|Offset to French [text](#text)
+0008|4|Offset to Spanish [text](#text)
+000C|4|Offset to German [text](#text)
+0010|4|Offset to Italian [text](#text)
 
-@ text offset
-```C
-int language1_offset;
-int language2_offset;
-int language3_offset;
-int language4_offset;
-int language5_offset;
-```
+#Text
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Offset to title string
+0004|4|Offset to success string
+0008|4|Offset to failure string
+000C|4|Offset to summary string
+0010|4|Offset to main monsters string
+0014|4|Offset to client string
+0018|4|Offset to sub quest string
 
-@ language offset
-```C
-int title_offset;
-int success_offset;
-int failure_offset;
-int summary_offset;
-int main_monsters_offset;
-int client_offset;
-int sub_quest_offset;
-```
+#Equipment/Items Presets
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Unknown
+0004|4|Unknown
+0008|4|Unknown
+000C|4|Unknown
+0010|4|Unknown
+0014|4|Unknown
+0018|4|Unknown
+001C|28|Equipment
+0038|28|Equipment
+0054|28|Equipment
+0070|28|Equipment
+008C|28|Equipment
+00A8|28|Equipment
+00C4|28|Equipment
+00E0|28|Equipment
+00Fc|4|Unknown
+0100|2|Item ID
+0102|2|Item count
 
-@ title offset
-```C
-short[32] title; // Each short represents a Unicode character
-```
