@@ -1,57 +1,71 @@
-```C
-int flags_offset;
-int magic;
-int supply_box_offset;
-int unknown; // something to do with sub quests
-int unknown[3];
-int reward_box1_offset;
-int reward_box2_offset;
-int reward_box3_offset;
-int boss_offset;
-int monster_offset;
-int intruder_offset;
-char boss_stats_1[8];
-char boss_stats_2[8];
-char boss_stats_3[8];
-char boss_stats_4[8];
-char boss_stats_5[8];
-char monster_stats[8];
-int unknown[4];
-int hr_points;
-int hr_points_penalty;
-int sub_hr_points;
-int unknown[2];
-int rank_related;
-int unknown[5];
-short flag1;
-short flag2;
-int fee;
-int reward;
-int penalty;
-int sub_reward;
-int time;
-int intruder_probability;
-int text_offset;
-short id;
-short stars;
-char locale;
-char terms1;
-char terms2;
-char unknown;
-int main_quest_count;
-int main_quest1_type;
-short main_quest1_id;
-short main_quest1_count;
-int main_quest2_type;
-short main_quest2_id;
-short main_quest2_count;
-int sub_quest_type;
-short sub_quest_id;
-short sub_quest_count;
-int challenge_quest_offset;
-short boss_icons[5];
-short unknown;
-```
+#MIB Header
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Offset to the flags in this header
+0004|4|Magic string "v005"
+0008|4|Offset to supply box section
+000C|4|Unknown (sub quest related)
+0010|4|Unknown
+0014|4|Unknown
+0018|4|Unknown
+001C|4|Offset to main reward box section
+0020|4|Offset to unknown reward box section
+0024|4|Offset to sub reward box section
+0028|4|Offset to large monster section
+002C|4|Offset to small monster section
+0030|4|Offset to intruder monster section
+0034|8|Large monster stats
+003C|8|Large monster stats
+0044|8|Large monster stats
+004C|8|Large monster stats
+0054|8|Large monster stats
+005C|8|Small monster stats
+0064|4|Unknown
+0068|4|Unknown
+006C|4|Unknown
+0070|4|Unknown
+0074|4|Main hunter rank points
+0078|4|Unknown
+007C|4|Sub hunter rank points
+0080|4|Unknown
+0084|4|Unknown
+0088|4|Unknown (rank related)
+008C|4|Unknown
+0090|4|Unknown
+0094|4|Unknown
+0098|4|Unknown
+009C|4|Unknown
+00A0|4|Flags
+00A4|4|Posting fee
+00A8|4|Main reward
+00AC|4|Main reward cart penalty
+00B0|4|Sub reward
+00B4|4|Time in minutes
+00B8|4|Probability of intruder monster
+00BC|4|Offset to text section
+00C0|2|ID
+00C2|2|Star ranking
+00C4|1|Map
+00C5|1|Requirement to join
+00C6|1|Requirement to join
+00C7|1|Unknown
+00C8|4|Unknown
+00CC|4|Main objective type
+00D0|2|Main objective ID
+00D2|2|Main objective count
+00D4|4|Main objective type
+00D8|2|Main objective ID
+00DA|2|Main objective count
+00DC|4|Sub objective type
+00E0|2|Sub objective ID
+00E2|2|Sub objective count
+00E4|4|Offset to armor/item presets
+00E8|2|Objective icon ID
+00EA|2|Objective icon ID
+00EC|2|Objective icon ID
+00EE|2|Objective icon ID
+00F0|2|Objective icon ID
+00F2|2|Unknown
 
 @ supply box offset
 ```C
