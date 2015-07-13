@@ -3,7 +3,7 @@ Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to the flags in this header
 0004|4|Magic string "v005"
-0008|4|Offset to supply box section
+0008|4|Offset to [supply box section](#supply-boxes)
 000C|4|Unknown (sub quest related)
 0010|4|Unknown
 0014|4|Unknown
@@ -67,15 +67,13 @@ Offset (Hex)|Size|Description
 00F0|2|Objective icon ID
 00F2|2|Unknown
 
-@ supply box offset
-```C
-char id;
-char count;
-short unknown;
-int supply_items_offset;
-int delivery_condition;
-int delivery_offset;
-```
+#Supply Boxes
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|1|Supply box ID
+0001|1|Number of slots in the supply box
+0002|2|Unknown
+0004|4|Offset to supply box items
 
 @ supply items offset
 ```C
