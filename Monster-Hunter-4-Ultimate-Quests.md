@@ -25,7 +25,7 @@ Offset (Hex)|Size|Description
 006C|4|Unknown
 0070|4|Unknown
 0074|4|Main hunter rank points
-0078|4|Unknown
+0078|4|Hunter rank penalty
 007C|4|Sub hunter rank points
 0080|4|Unknown
 0084|4|Unknown
@@ -38,7 +38,10 @@ Offset (Hex)|Size|Description
 0094|4|Unknown
 0098|4|Unknown
 009C|4|Unknown
-00A0|4|Flags
+00A0|1|Flag1 (quest type)
+00A1|1|Flag2 (repel related)
+00A2|1|Flag3 (subquest related)
+00A3|1|Unknown (Flag4?)
 00A4|4|Posting fee
 00A8|4|Main reward
 00AC|4|Main reward death penalty
