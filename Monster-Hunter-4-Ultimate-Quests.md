@@ -107,6 +107,7 @@ Offset (Hex)|Size|Description
 
 ##Large Monsters
 There will be one or multiple of these structures each being the offset to a group of monster that spawn at the same time.
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to [large monster definitions](#large-monster-definitions)
