@@ -1,46 +1,42 @@
-## Header Format
+##MOD Header
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Magic string "MOD\x00"
+0004|2|Magic value 0xE6
+0006|2|Bone count
+0008|2|Mesh count
+000A|2|Material count
+000C|4|Total vertex count
+0010|4|Total face count
+0014|4|Unknown
+0018|4|Vertex buffer size
+001C|4|Unknown
+0020|4|Unknown
+0024|4|Unknown
+0028|4|Offset to bones
+002C|4|Unknown
+0030|4|Offset to material names
+0034|4|Offset to [mesh info](#mesh-info)
+0038|4|Offset to vertex buffer
+003C|4|Offset to face buffer
 
-```C
-char magic[4] = "MOD\x00";
-short constant = 0xE6;
-short bone_count;
-short mesh_count;
-short material_count;
-int total_vertex_count;
-int unknown1;
-int unknown2;
-int vertex_buffer_length;
-int unknown3;
-int unknown4;
-int unknown5;
-int bones_offset;
-int unknown_offset;
-int materials_offset;
-int meshes_offset;
-int vertex_buffer_offset;
-int face_buffer_offset;
-```
+##Mesh Info
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|2|Unknown
+0002|2|Vertex count
+0004|4|Unknown
+0008|2|Unknown
+000A|1|Vertex size
+000B|1|Vertex type
+000C|4|Vertex start index
+0010|4|Vertex buffer offset
+0014|4|Unknown
+0018|4|Face start index
+001C|4|Face count
+0020|4|Unknown
+0024|2|Mesh ID
+0026|2|Unknown
+0028|4|Unknown
+002C|4|Unknown
 
-## Mesh Data
-
-```C
-short unknown1;
-short vertex_count;
-int unknown2;
-short unknown3;
-char vertex_size;
-char vertex_type;
-int vertex_start_index;
-int vertex_buffer_offset;
-int unknown5;
-int face_start_index;
-int face_count;
-int unknown6;
-int unknown7;
-int unknown8;
-int unknown9;
-```
-
-## Code
-
-Looking at the disassembled code for Monster Hunter 4 Ultimate, the function that parses the MOD header starts at 0x006804A8
