@@ -4,10 +4,10 @@ Offset (Hex)|Size|Description
 0000|4|Offset to the flags in this header
 0004|4|Magic string "v005"
 0008|4|Offset to [supply boxes](#supply-boxes)
-000C|4|Unknown (sub quest related)
-0010|4|Unknown
-0014|4|Unknown
-0018|4|Unknown
+000C|4|Unknown (Supply Box ID related)
+0010|4|Unknown ^
+0014|4|Unknown ^
+0018|4|Unknown ^
 001C|4|Offset to main [reward box](#reward-boxes)
 0020|4|Offset to unknown [reward box](#reward-boxes)
 0024|4|Offset to sub [reward box](#reward-boxes)
@@ -41,7 +41,7 @@ Offset (Hex)|Size|Description
 00A0|1|Flag1 (quest type)
 00A1|1|Flag2 (repel related)
 00A2|1|Flag3 (subquest related)
-00A3|1|Unknown (Flag4?)
+00A3|1|Flag4 (08=Ship Integrity)
 00A4|4|Posting fee
 00A8|4|Main reward
 00AC|4|Main reward death penalty
