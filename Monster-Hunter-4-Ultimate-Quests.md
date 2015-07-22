@@ -33,7 +33,7 @@ Offset (Hex)|Size|Description
 0089|1|Unknown
 008A|1|Carve Table (00=Arena, 01=LR, 02=HR, 03=G)
 008B|1|Unknown
-008C|4|Unknown
+008C|4|Spawn Area (00=Camp, 01=Random, 02=Elder dragon fight)
 0090|4|Unknown
 0094|4|Unknown
 0098|4|Unknown
