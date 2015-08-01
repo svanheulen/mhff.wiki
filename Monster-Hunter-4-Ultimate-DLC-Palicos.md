@@ -31,7 +31,7 @@ Offset (Hex)|Size|Description
 0021|1|Clothing Green Value
 0022|1|Clothing Blue Value
 0023|1|Terminator (0xFF)
-0024|1|Offsets to Text
+0024|4|Offsets to Text
 
 ##Text
 Offset (Hex)|Size|Description
