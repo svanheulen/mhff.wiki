@@ -1,7 +1,7 @@
 ##MIB Header
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|4|Offset to the flags in this header1
+0000|4|Offset to the flags in this header
 0004|4|Magic string "v005"
 0008|4|Offset to [supply boxes](#supply-boxes)
 000C|4|Unknown (Supply Box ID related)
