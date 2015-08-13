@@ -30,10 +30,13 @@ Offset (Hex)|Size|Description
 0080|4|Unknown
 0084|4|Unknown
 0088|1|Unknown
-0089|1|Unknown
+0089|1|Gathering Rank
 008A|1|Carve Table (00=Arena, 01=LR, 02=HR, 03=G)
-008B|1|Unknown
-008C|4|Spawn Area (00=Camp, 01=Random, 02=Elder dragon fight)
+008B|1|AI Level
+008C|1|Spawn Area (00=Camp, 01=Random, 02=Elder dragon fight)
+008D|1|Arena Fence (00 = Off, 00 = On)
+008E|1|Unknown
+008F|1|Unknown
 0090|4|Unknown
 0094|4|Unknown
 0098|4|Unknown
