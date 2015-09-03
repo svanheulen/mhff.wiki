@@ -15,7 +15,7 @@ Offset (Hex)|Size|Description
 000D|1|Raw Attack
 000E|1|Amount of Slots
 000F|1|
-0010|1|Closure Value
+0010|1|
 0011|1|Rarity
 0012|1|Upgrade Level
 0013|1|Hone Value
