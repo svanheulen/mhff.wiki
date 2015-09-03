@@ -1,3 +1,5 @@
+Equipment structures are 28 bytes long and are used in Challenge Quests and Save Data.
+
 ##Relic Weapons
 Offset (Hex)|Size|Description
 ------------|----|-----------
@@ -13,4 +15,19 @@ Offset (Hex)|Size|Description
 000D|1|Raw Attack
 0011|1|Rarity
 0013|1|Hone Value
+
+##Talismans
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|1|Equipment Type
+0001|1|Amount of Slots
+0002|2|Equipment ID
+0006|2|Gem Slot 1
+0008|2|Gem Slot 2
+000A|2|Gem Slot 3
+000C|2|Skill 1 Type
+000E|2|Skill 1 Amount
+0010|2|Skill 2 Type
+0012|2|Skill 2 Amount
+
 
