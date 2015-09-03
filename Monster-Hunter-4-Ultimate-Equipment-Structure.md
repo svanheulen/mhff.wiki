@@ -13,7 +13,11 @@ Offset (Hex)|Size|Description
 000A|2|Gem Slot 3
 000C|1|Sharpness
 000D|1|Raw Attack
+000E|1|Amount of Slots
+000F|1|
+0010|1|Closure Value
 0011|1|Rarity
+0012|1|Upgrade Level
 0013|1|Hone Value
 
 ##Talismans
