@@ -15,7 +15,7 @@ Offset (Hex)|Size|Description
 000D|1|Raw Attack
 000E|1|Amount of Slots
 000F|1|
-0010|1|Glow? (0E Off, 09 On)
+0010|1|Glow? (0E On)
 0011|1|Rarity
 0012|1|Upgrade Level
 0013|1|Hone Value
