@@ -24,8 +24,8 @@ Offset (Hex)|Size|Description
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0001|1|
-0004|1|
-0005|1|
+0004|1|Color
+0005|1|Color
 0006|2|Gem Slot 1
 0008|2|Gem Slot 2
 000A|2|Gem Slot 3
