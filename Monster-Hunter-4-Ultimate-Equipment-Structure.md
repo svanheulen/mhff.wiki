@@ -14,7 +14,7 @@ Offset (Hex)|Size|Description
 000C|1|Sharpness
 000D|1|Attack/Affinity/Defense
 000E|1|Amount of Slots
-000F|1|
+000F|1|Horn Notes/GL Shot Type/Etc
 0010|1|Glow? (0E On)
 0011|1|Rarity
 0012|1|Base Appraisal Item
