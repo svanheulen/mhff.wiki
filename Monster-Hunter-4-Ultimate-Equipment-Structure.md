@@ -20,6 +20,24 @@ Offset (Hex)|Size|Description
 0012|1|Base Appraisal Item
 0013|1|Hone Value
 
+##Relic Insect Glaives 
+Offset (Hex)|Size|Description
+------------|----|-----------
+0001|1|Kinsect Level (Max 0B)
+000F|1|Kinsect Type
+0014|1|Power Growth
+0015|1|Stamina Growth
+0016|1|Speed Growth
+0017|1|Fire Growth
+0018|1|Water Growth
+0019|1|Thunder Growth
+001A|1|Ice Growth
+001B|1|Dragon Growth
+
+
+
+
+
 ##Talismans
 Offset (Hex)|Size|Description
 ------------|----|-----------
