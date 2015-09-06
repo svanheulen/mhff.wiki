@@ -23,7 +23,7 @@ Offset (Hex)|Size|Description
 ##Relic Armor
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0001|1|
+0001|1|Equipment Level
 0004|1|Color
 0005|1|Color
 0006|2|Gem Slot 1
