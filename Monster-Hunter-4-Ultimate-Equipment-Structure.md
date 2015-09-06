@@ -34,6 +34,7 @@ Offset (Hex)|Size|Description
 0010|1|Glow/Slots
 0011|1|Rarity
 0012|1|
+0013|1|Color Mode
 
 ##Relic Insect Glaives 
 Offset (Hex)|Size|Description
