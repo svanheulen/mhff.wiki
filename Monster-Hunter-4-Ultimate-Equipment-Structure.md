@@ -20,6 +20,21 @@ Offset (Hex)|Size|Description
 0012|1|Base Appraisal Item
 0013|1|Hone Value
 
+##Relic Armor
+Offset (Hex)|Size|Description
+------------|----|-----------
+0001|1|
+0004|1|
+0005|1|
+0006|2|Gem Slot 1
+0008|2|Gem Slot 2
+000A|2|Gem Slot 3
+000C|1|Elemental Res
+000D|1|Armor Def
+0010|1|Glow/Slots
+0011|1|Rarity
+0012|1|
+
 ##Relic Insect Glaives 
 Offset (Hex)|Size|Description
 ------------|----|-----------
