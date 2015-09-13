@@ -13,9 +13,9 @@ Offset (Hex)|Size|Description
 000A|2|Gem Slot 3
 000C|1|Sharpness
 000D|1|Attack/Affinity/Defense
-000E|1|Amount of Slots
+000E|1|Upgrade Amount
 000F|1|Horn Notes/GL Shot Type/Etc
-0010|1|Glow? (0E On)
+0010|1|Slots 
 0011|1|Rarity
 0012|1|Base Appraisal Item
 0013|1|Hone Value
