@@ -18,7 +18,7 @@ Offset (Hex)|Size|Description
 0010|1|Slots 
 0011|1|Rarity
 0012|1|Base Appraisal Item
-0013|1|Hone Value
+0013|1|Hone Value (40=Atk,80=Def,C0=Life)
 
 ##Relic Armor
 Offset (Hex)|Size|Description
