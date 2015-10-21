@@ -1,71 +1,65 @@
 Equipment structures are 28 bytes long and are used in Challenge Quests and Save Data.
 
-##Relic Weapons
+##Weapons
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1|Equipment Type
-0001|1|Unknown 
-0002|2|Equipment ID
-0004|1|Element/Status Value
-0005|1|Element/Status Type
-0006|2|Gem Slot 1
-0008|2|Gem Slot 2
-000A|2|Gem Slot 3
+0000|1|Weapon type
+0001|1|Kinsect level (max 0x0B)
+0002|2|Weapon ID
+0004|1|Element value
+0005|1|Element type
+0006|2|Decoration slot 1
+0008|2|Decoration slot 2
+000A|2|Decoration slot 3
 000C|1|Sharpness
-000D|1|Attack/Affinity/Defense
-000E|1|Upgrade Amount
-000F|1|Horn Notes/GL Shot Type/Etc
-0010|1|Slots 
+000D|1|Attack, affinity, defense
+000E|1|Upgrade level
+000F|1|Hunting Horn notes, Gunlance shelling, Switch Axe phial, Charge Blade phial, Kinsect type (other?)
+0010|1|Clean or rusted (bit 0), no glow or glow (bit 1), number of slots (bits 2-3)
 0011|1|Rarity
-0012|1|Base Appraisal Item
-0013|1|Hone Value (40=Atk,80=Def,C0=Life)
+0012|1|Polish requirements
+0013|1|Hone type (0x00=none, 0x40=attack, 0x80=defense, 0xC0=life)
+0014|1|Kinsect power growth
+0015|1|Kinsect stamina growth
+0016|1|Kinsect speed growth
+0017|1|Kinsect fire growth
+0018|1|Kinsect water growth
+0019|1|Kinsect thunder growth
+001A|1|Kinsect ice growth
+001B|1|Kinsect dragon growth
 
-##Relic Armor
+##Armor
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0001|1|Equipment Level
-0004|1|Color
-0005|1|Color
-0006|2|Gem Slot 1
-0008|2|Gem Slot 2
-000A|2|Gem Slot 3
-000C|1|Elemental Res
-000D|1|Armor Def
-0010|1|Glow/Slots
+0000|1|Equipment type
+0001|1|Upgrade level
+0002|2|Equipment ID
+0004|2|Armor pigment
+0006|2|Decoration slot 1
+0008|2|Decoration slot 2
+000A|2|Decoration slot 3
+000C|1|Elemental resistances (max 0x27)
+000D|1|Defense (max 0x1B)
+000E|2|Unknown
+0010|1|Clean or rusted (bit 0), no glow or glow (bit 1), number of slots (bits 2-3)
 0011|1|Rarity
-0012|1|
-0013|1|Color Mode
-
-##Relic Insect Glaives 
-Offset (Hex)|Size|Description
-------------|----|-----------
-0001|1|Kinsect Level (Max 0B)
-000F|1|Kinsect Type
-0014|1|Power Growth
-0015|1|Stamina Growth
-0016|1|Speed Growth
-0017|1|Fire Growth
-0018|1|Water Growth
-0019|1|Thunder Growth
-001A|1|Ice Growth
-001B|1|Dragon Growth
-
-
-
-
+0012|1|Polish requirements
+0013|1|Color mode (0x00=default, 0x40=custom, 0x80=rainbow)
+0014|8|Unknown
 
 ##Talismans
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1|Equipment Type
-0001|1|Amount of Slots
-0002|2|Equipment ID
-0006|2|Gem Slot 1
-0008|2|Gem Slot 2
-000A|2|Gem Slot 3
-000C|2|Skill 1 Type
-000E|2|Skill 1 Amount
-0010|2|Skill 2 Type
-0012|2|Skill 2 Amount
-
+0000|1|Talisman type (always 0x06)
+0001|1|Number of slots
+0002|2|Talisman ID
+0004|2|Unknown
+0006|2|Decoration slot 1
+0008|2|Decoration slot 2
+000A|2|Decoration slot 3
+000C|2|Skill 1 ID
+000E|2|Skill 1 amount
+0010|2|Skill 2 ID
+0012|2|Skill 2 amount
+0014|8|Unknown
 
