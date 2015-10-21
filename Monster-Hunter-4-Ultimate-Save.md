@@ -20,35 +20,26 @@ Offset (Hex)|Size|Description
 00038|4|Play time
 0003C|4|Unknown (padding)
 00040|28|Equipment slot 1
-0005C|28|Equipment slot 2
-00078|28|Equipment slot 3
-00094|28|Equipment slot 4
-000B0|28|Equipment slot 5
-000CC|28|Equipment slot 6
+...|...|...
 000E8|28|Equipment slot 7
 00104|2|Equip. box index for equipment slot 1
-00106|2|Equip. box index for equipment slot 2
-00108|2|Equip. box index for equipment slot 3
-0010A|2|Equip. box index for equipment slot 4
-0010C|2|Equip. box index for equipment slot 5
-0010E|2|Equip. box index for equipment slot 6
+...|...|...
 00110|2|Equip. box index for equipment slot 7
 00112|78|Unknown
 0015E|4|Item box, slot 1
-00162|4x1398|More item box slots
-0173A|4|Item box, slot 1400 (last)
+...|...|...
+0173A|4|Item box, slot 1400
 0173E|28|Equip. box, slot 1
-0175a|28x1498|More equip. box slots
-0BB32|28|Equip. box, slot 1500 (last)
+...|...|...
+0BB32|28|Equip. box, slot 1500
 0BB4E|4|Palico equip. box slot 1
-0BB52|4x598|More palico equip. box slots
-0C4AA|4|Palico equip. box slot 600 (last)
+...|...|...
+0C4AA|4|Palico equip. box slot 600
 0C4AE|2|Unknown
 0C4B0|24|Palico name
 0C4C8|8|Unknown
-0C4D0|3|Palico coat color
-0C4D3|3|Palico clothing color
-0C4D6|2|Unknown
+0C4D0|4|Palico coat color
+0C4D4|4|Palico clothing color
 0C4D8|1|Palico coat type
 0C4D9|1|Palico clothing type
 0C4DA|1|Palico eyes type
@@ -57,14 +48,14 @@ Offset (Hex)|Size|Description
 0C4DD|1|Palico voice
 0C4DE|1558|Unknown
 0CAF4|4|Gunner pouch slot 1
-0CAF8|4x6|moreunner pouch slots
+...|...|...
 0CB10|4|Gunner pouch slot 8
 0CB14|4|Item pouch slot 1
-0CB18|4x22|More item pouch slots
+...|...|...
 0CB70|4|Item pouch slot 24
 0CB74|4404|Unknown
 0DCA8|304|Registered guild quest 1
-0DDD8|304x8|More registered guild quests
+...|...|...
 0E758|304|Registered guild quest 10
 0E888|24|Unknown
 0E8A0|4|Caravan points
@@ -77,16 +68,18 @@ Offset (Hex)|Size|Description
 0F13E|2|Fighting forte
 0F140|2|Protection forte
 0F142|2|Support forte
-0F144|2|Bombing forte
-0F146|2|Stealing forte
-0F148|2|Treasure forte
-0F14A|2|Healing forte
+0F144|2|Healing forte
+0F146|2|Bombing forte
+0F148|2|Stealing forte
+0F14A|2|Treasure forte
 0F14C|2|Launching forte
 0F14E|2|Stamina forte
 0F150|488|Unknown
 0F338|232|Palico 1st stringer 1
-0F420|232|Palico 1st stringer 2
-.....|...|.....
+...|...|...
+0F6D8|232|Palico 1st stringer 5
+0F7C0|232|Palico reserve 1
+...|...|...
 12428|232|Palico reserve 50
 12510|144|Unknown
 
@@ -108,11 +101,7 @@ Offset (Hex)|Size|Description
 1262C|2|Compelted G-rank quests
 1262E|2|Unknown (padding)
 12630|28|Equipment slot 1
-1264C|28|Equipment slot 2
-12668|28|Equipment slot 3
-12684|28|Equipment slot 4
-126A0|28|Equipment slot 5
-126BC|28|Equipment slot 6
+...|...|...
 126D8|28|Equipment slot 7
 126F4|4|Unity level
 126F8|4|StreetPass tags
@@ -139,17 +128,42 @@ Offset (Hex)|Size|Description
 127F4|4|Unknown (padding?)
 127F8|4|Play time
 127FC|160|Hunter's journal 1
-1289C|160x8|More hunter's journals
-12D9C|160|Hunter's journal 10 (last)
+...|...|...
+12D9C|160|Hunter's journal 10
 12E3C|32|Awards
 12E5C|10|Monster log 1
-12E66|10x66|More monster logs
-130FA|10|Monster log 68 (last)
+...|...|...
+130FA|10|Monster log 68
 13104|160|Unknown
 131A4|20|Arena log 1
-131B8|20x14|More arena logs
-132D0|20|Arena log 16 (last)
-132E4|1308|Unknown
+...|...|...
+132D0|20|Arena log 16
+132E4|990|Unknown
+136C2|2|Main Palico weapon
+136C4|24|Main Palico name
+136DC|30|Unknown
+136FA|1|Main Palico clothing (bit 0), ears (bits 1-2), tail types (bits 3-4)
+136FB|1|Main Palico eye type
+136FC|1|Main Palico coat type
+136FD|9|Unknown
+13706|1|Main Palico head
+13707|1|Main Palico chest
+13708|2|Main Palico coat color
+1370A|2|Main Palico clothing color
+1370C|2|Unknown
+1370E|24|Sub Palico name
+13726|60|Unknown
+13744|1|Sub Palico clothing (bit 0), ears (bits 1-2), tail types (bits 3-4)
+13745|1|Sub Palico eye type
+13746|1|Sub Palico coat type
+13747|9|Unknown
+13750|1|Sub Palico head
+13751|1|Sub Palico chest
+13752|2|Sub Palico coat color
+13754|2|Sub Palico clothing color
+13756|2|Unknown
+13758|20|Main Palico forte counts
+1376C|148|Unknown
 
 ##StreetPass Palico Section
 Offset (Hex)|Size|Description
