@@ -13,12 +13,12 @@ Offset (Hex)|Size|Description
 00022|3|Hair color
 00025|3|Clothing color
 00028|3|Skin tone
-0002B|1|Padding
+0002B|1|Unknown (padding)
 0002C|4|Hunter rank
 00030|4|Total HR points
 00034|4|Funds
 00038|4|Play time
-0003C|4|Padding
+0003C|4|Unknown (padding)
 00040|28|Equipment slot 1
 0005C|28|Equipment slot 2
 00078|28|Equipment slot 3
@@ -43,7 +43,19 @@ Offset (Hex)|Size|Description
 0BB4E|4|Palico equip. box slot 1
 0BB52|4x598|More palico equip. box slots
 0C4AA|4|Palico equip. box slot 600 (last)
-0C4AE|1606|Unknown
+0C4AE|2|Unknown
+0C4B0|24|Palico name
+0C4C8|8|Unknown
+0C4D0|3|Palico coat color
+0C4D3|3|Palico clothing color
+0C4D6|2|Unknown
+0C4D8|1|Palico coat type
+0C4D9|1|Palico clothing type
+0C4DA|1|Palico eyes type
+0C4DB|1|Palico ears type
+0C4DC|1|Palico tail type
+0C4DD|1|Palico voice
+0C4DE|1558|Unknown
 0CAF4|4|Gunner pouch slot 1
 0CAF8|4x6|moreunner pouch slots
 0CB10|4|Gunner pouch slot 8
@@ -54,7 +66,29 @@ Offset (Hex)|Size|Description
 0DCA8|304|Registered guild quest 1
 0DDD8|304x8|More registered guild quests
 0E758|304|Registered guild quest 10
-0E888|15736|Unknown
+0E888|24|Unknown
+0E8A0|4|Caravan points
+0E8A4|12|Unknown
+0E8B0|264|Expedition (low)
+0E9B8|264|Expedition (high)
+0EAC0|264|Expedition (g-rank)
+0EBC8|25972|Unknown (guild hall hunters?)
+0F13C|2|Leadership forte
+0F13E|2|Fighting forte
+0F140|2|Protection forte
+0F142|2|Support forte
+0F144|2|Bombing forte
+0F146|2|Stealing forte
+0F148|2|Treasure forte
+0F14A|2|Healing forte
+0F14C|2|Launching forte
+0F14E|2|Stamina forte
+0F150|488|Unknown
+0F338|232|Palico 1st stringer 1
+0F420|232|Palico 1st stringer 2
+.....|...|.....
+12428|232|Palico reserve 50
+12510|144|Unknown
 
 ##Guild Card Section
 Offset (Hex)|Size|Description
@@ -72,7 +106,7 @@ Offset (Hex)|Size|Description
 12628|2|Completed arena quests
 1262A|2|Completed caravan (high) quests
 1262C|2|Compelted G-rank quests
-1262E|2|Unknown (padding?)
+1262E|2|Unknown (padding)
 12630|28|Equipment slot 1
 1264C|28|Equipment slot 2
 12668|28|Equipment slot 3
