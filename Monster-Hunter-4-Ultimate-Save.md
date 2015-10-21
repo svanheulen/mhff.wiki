@@ -6,19 +6,19 @@ Offset (Hex)|Size|Description
 00019|1|Face
 0001a|1|Hair style
 0001b|1|Clothing type
-0001c|1|Unknown (voice?)
+0001c|1|Voice
 0001d|1|Eye color
 0001e|1|Features type
-0001f|3|Clothing (or features) color
+0001f|3|Features color
 00022|3|Hair color
-00025|3|Features (or clothing) color
+00025|3|Clothing color
 00028|3|Skin tone
-0002B|1|Unknown (padding?)
+0002B|1|Padding
 0002C|4|Hunter rank
 00030|4|Total HR points
 00034|4|Funds
 00038|4|Play time
-0003C|4|Unknown (padding?)
+0003C|4|Padding
 00040|28|Equipment slot 1
 0005C|28|Equipment slot 2
 00078|28|Equipment slot 3
@@ -26,17 +26,30 @@ Offset (Hex)|Size|Description
 000B0|28|Equipment slot 5
 000CC|28|Equipment slot 6
 000E8|28|Equipment slot 7
-00104|90|Unknown
+00104|2|Equip. box index for equipment slot 1
+00106|2|Equip. box index for equipment slot 2
+00108|2|Equip. box index for equipment slot 3
+0010A|2|Equip. box index for equipment slot 4
+0010C|2|Equip. box index for equipment slot 5
+0010E|2|Equip. box index for equipment slot 6
+00110|2|Equip. box index for equipment slot 7
+00112|78|Unknown
 0015E|4|Item box, slot 1
 00162|4x1398|More item box slots
 0173A|4|Item box, slot 1400 (last)
 0173E|28|Equip. box, slot 1
 0175a|28x1498|More equip. box slots
 0BB32|28|Equip. box, slot 1500 (last)
-0BB4E|4038|Unknown
-0CB14|4|Item pouch, slot 1
+0BB4E|4|Palico equip. box slot 1
+0BB52|4x598|More palico equip. box slots
+0C4AA|4|Palico equip. box slot 600 (last)
+0C4AE|1606|Unknown
+0CAF4|4|Gunner pouch slot 1
+0CAF8|4x6|moreunner pouch slots
+0CB10|4|Gunner pouch slot 8
+0CB14|4|Item pouch slot 1
 0CB18|4x22|More item pouch slots
-0CB70|4|Item pouch, slot 24
+0CB70|4|Item pouch slot 24
 0CB74|4404|Unknown
 0DCA8|304|Registered guild quest 1
 0DDD8|304x8|More registered guild quests
@@ -73,7 +86,7 @@ Offset (Hex)|Size|Description
 12730|74|Unknown (padding?)
 1277A|1|Gender
 1277B|1|Face
-1277C|1|Unknown (voice?)
+1277C|1|Voice
 1277D|1|Eye color
 1277E|1|Features type
 1277F|1|Clothing type
