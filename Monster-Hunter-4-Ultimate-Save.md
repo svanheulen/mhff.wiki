@@ -19,22 +19,34 @@ Offset (Hex)|Size|Description
 00034|4|Funds
 00038|4|Play time
 0003C|4|Unknown (padding)
-00040|28|Equipment slot 1
-...|...|...
-000E8|28|Equipment slot 7
-00104|2|Equip. box index for equipment slot 1
-...|...|...
-00110|2|Equip. box index for equipment slot 7
+00040|28|Equipped weapon
+0005C|28|Equipped chest armor
+00078|28|Equipped arms armor
+00094|28|Equipped waist armor
+000B0|28|Equipped legs armor
+000CC|28|Equipped head armor
+000E8|28|Equipped talisman
+00104|2|Equipment box index for equipped weapon
+00106|2|Equipment box index for equipped chest armor
+00108|2|Equipment box index for equipped arms armor
+0010A|2|Equipment box index for equipped waist armor
+0010C|2|Equipment box index for equipped legs armor
+0010E|2|Equipment box index for equipped head armor
+00110|2|Equipment box index for equipped talisman
 00112|78|Unknown
-0015E|4|Item box, slot 1
+0015E|2|Item box slot 1, item ID
+00160|2|Item box slot 1, item count
 ...|...|...
-0173A|4|Item box, slot 1400
-0173E|28|Equip. box, slot 1
+0173A|2|Item box slot 1400, item ID
+0173C|2|Item box slot 1400, item count
+0173E|28|Equipment box slot 1
 ...|...|...
-0BB32|28|Equip. box, slot 1500
-0BB4E|4|Palico equip. box slot 1
+0BB32|28|Equipment box slot 1500
+0BB4E|2|Palico equipment box slot 1, equipment type
+0BB50|2|Palico equipment box slot 1, equipment ID
 ...|...|...
-0C4AA|4|Palico equip. box slot 600
+0C4AA|2|Palico equipment box slot 600, equipment type
+0C4AC|2|Palico equipment box slot 600, equipment ID
 0C4AE|2|Unknown
 0C4B0|24|Palico name
 0C4C8|8|Unknown
@@ -47,12 +59,16 @@ Offset (Hex)|Size|Description
 0C4DC|1|Palico tail type
 0C4DD|1|Palico voice
 0C4DE|1558|Unknown
-0CAF4|4|Gunner pouch slot 1
+0CAF4|2|Gunner pouch slot 1, item ID
+0CAF6|2|Gunner pouch slot 1, item count
 ...|...|...
-0CB10|4|Gunner pouch slot 8
-0CB14|4|Item pouch slot 1
+0CB10|2|Gunner pouch slot 8, item ID
+0CB12|2|Gunner pouch slot 8, item count
+0CB14|2|Item pouch slot 1, item ID
+0CB16|2|Item pouch slot 1, item count
 ...|...|...
-0CB70|4|Item pouch slot 24
+0CB70|2|Item pouch slot 24, item ID
+0CB72|2|Item pouch slot 24, item count
 0CB74|4404|Unknown
 0DCA8|304|Registered guild quest 1
 ...|...|...
@@ -64,16 +80,16 @@ Offset (Hex)|Size|Description
 0E9B8|264|Expedition (high)
 0EAC0|264|Expedition (g-rank)
 0EBC8|1396|Unknown (guild hall hunters?)
-0F13C|2|Leadership forte
-0F13E|2|Fighting forte
-0F140|2|Protection forte
-0F142|2|Support forte
-0F144|2|Healing forte
-0F146|2|Bombing forte
-0F148|2|Stealing forte
-0F14A|2|Treasure forte
-0F14C|2|Launching forte
-0F14E|2|Stamina forte
+0F13C|2|Palico leadership forte count
+0F13E|2|Palico gighting forte count
+0F140|2|Palico protection forte count
+0F142|2|Palico support forte count
+0F144|2|Palico healing forte count
+0F146|2|Palico bombing forte count
+0F148|2|Palico stealing forte count
+0F14A|2|Palico treasure forte count
+0F14C|2|Palico launching forte count
+0F14E|2|Palico stamina forte count
 0F150|488|Unknown
 0F338|232|Palico 1st stringer 1
 ...|...|...
@@ -87,9 +103,9 @@ Offset (Hex)|Size|Description
 Offset (Hex)|Size|Description
 ------------|----|-----------
 12600|1|Unknown (crown?)
-12601|1|Title 2
-12602|2|Title 1
-12604|2|Title 3
+12601|1|Middle title ID
+12602|2|First title ID
+12604|2|Last title ID
 12606|2|Hunter rank
 12608|24|Name
 12620|2|Completed caravan (low) quests
@@ -100,9 +116,13 @@ Offset (Hex)|Size|Description
 1262A|2|Completed caravan (high) quests
 1262C|2|Compelted G-rank quests
 1262E|2|Unknown (padding)
-12630|28|Equipment slot 1
-...|...|...
-126D8|28|Equipment slot 7
+12630|28|Equipped weapon
+1264C|28|Equipped chest armor
+12668|28|Equipped arms armor
+12684|28|Equipped waist armor
+126A0|28|Equipped legs armor
+126BC|28|Equipped head armor
+126D8|28|Equipped talisman
 126F4|4|Unity level
 126F8|4|StreetPass tags
 126FC|52|Greeting
@@ -161,7 +181,16 @@ Offset (Hex)|Size|Description
 13752|2|Sub Palico coat color
 13754|2|Sub Palico clothing color
 13756|2|Unknown
-13758|20|Main Palico forte counts
+13758|2|Palico leadership forte count
+1375A|2|Palico gighting forte count
+1375C|2|Palico protection forte count
+1375E|2|Palico support forte count
+13760|2|Palico healing forte count
+13762|2|Palico bombing forte count
+13764|2|Palico stealing forte count
+13766|2|Palico treasure forte count
+13768|2|Palico launching forte count
+1376A|2|Palico stamina forte count
 1376C|148|Unknown
 
 ##StreetPass Palico Section
