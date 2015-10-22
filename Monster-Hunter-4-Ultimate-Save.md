@@ -63,7 +63,7 @@ Offset (Hex)|Size|Description
 0E8B0|264|Expedition (low)
 0E9B8|264|Expedition (high)
 0EAC0|264|Expedition (g-rank)
-0EBC8|25972|Unknown (guild hall hunters?)
+0EBC8|1396|Unknown (guild hall hunters?)
 0F13C|2|Leadership forte
 0F13E|2|Fighting forte
 0F140|2|Protection forte
@@ -81,7 +81,7 @@ Offset (Hex)|Size|Description
 0F7C0|232|Palico reserve 1
 ...|...|...
 12428|232|Palico reserve 50
-12510|144|Unknown
+12510|240|Unknown
 
 ##Guild Card Section
 Offset (Hex)|Size|Description
@@ -133,8 +133,7 @@ Offset (Hex)|Size|Description
 12E3C|32|Awards
 12E5C|10|Monster log 1
 ...|...|...
-130FA|10|Monster log 68
-13104|160|Unknown
+1319A|10|Monster log 82
 131A4|20|Arena log 1
 ...|...|...
 132D0|20|Arena log 16
@@ -152,7 +151,7 @@ Offset (Hex)|Size|Description
 1370A|2|Main Palico clothing color
 1370C|2|Unknown
 1370E|24|Sub Palico name
-13726|60|Unknown
+13726|30|Unknown
 13744|1|Sub Palico clothing (bit 0), ears (bits 1-2), tail types (bits 3-4)
 13745|1|Sub Palico eye type
 13746|1|Sub Palico coat type
