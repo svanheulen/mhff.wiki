@@ -1,4 +1,5 @@
-##Character Section
+##Structure of "userN" Files
+###Character Section
 Offset (Hex)|Size|Description
 ------------|----|-----------
 00000|24|Name
@@ -9,10 +10,10 @@ Offset (Hex)|Size|Description
 0001c|1|Voice
 0001d|1|Eye color
 0001e|1|Features type
-0001f|3|Features color
-00022|3|Hair color
-00025|3|Clothing color
-00028|3|Skin tone
+0001f|3|Features color (24bit RGB)
+00022|3|Hair color (24bit RGB)
+00025|3|Clothing color (24bit RGB)
+00028|3|Skin tone (24bit RGB)
 0002B|1|Unknown (padding)
 0002C|4|Hunter rank
 00030|4|Total HR points
@@ -47,18 +48,9 @@ Offset (Hex)|Size|Description
 ...|...|...
 0C4AA|2|Palico equipment box slot 600, equipment type
 0C4AC|2|Palico equipment box slot 600, equipment ID
-0C4AE|2|Unknown
-0C4B0|24|Palico name
-0C4C8|8|Unknown
-0C4D0|4|Palico coat color
-0C4D4|4|Palico clothing color
-0C4D8|1|Palico coat type
-0C4D9|1|Palico clothing type
-0C4DA|1|Palico eyes type
-0C4DB|1|Palico ears type
-0C4DC|1|Palico tail type
-0C4DD|1|Palico voice
-0C4DE|1558|Unknown
+0C4AE|2|Unknown (padding)
+0C4B0|232|Main Palico
+0C598|1372|Unknown
 0CAF4|2|Gunner pouch slot 1, item ID
 0CAF6|2|Gunner pouch slot 1, item count
 ...|...|...
@@ -91,21 +83,21 @@ Offset (Hex)|Size|Description
 0F14C|2|Palico launching forte count
 0F14E|2|Palico stamina forte count
 0F150|488|Unknown
-0F338|232|Palico 1st stringer 1
+0F338|232|First stringer Palico 1
 ...|...|...
-0F6D8|232|Palico 1st stringer 5
-0F7C0|232|Palico reserve 1
+0F6D8|232|First stringer Palico 5
+0F7C0|232|Reserve Palico 1
 ...|...|...
-12428|232|Palico reserve 50
+12428|232|Reserve Palico 50
 12510|240|Unknown
 
-##Guild Card Section
+###Guild Card Section
 Offset (Hex)|Size|Description
 ------------|----|-----------
 12600|1|Unknown (crown?)
-12601|1|Middle title ID
-12602|2|First title ID
-12604|2|Last title ID
+12601|1|Middle title
+12602|2|First title
+12604|2|Last title
 12606|2|Hunter rank
 12608|24|Name
 12620|2|Completed caravan (low) quests
@@ -167,8 +159,8 @@ Offset (Hex)|Size|Description
 136FD|9|Unknown
 13706|1|Main Palico head
 13707|1|Main Palico chest
-13708|2|Main Palico coat color
-1370A|2|Main Palico clothing color
+13708|2|Main Palico coat color (16bit 565 BGR)
+1370A|2|Main Palico clothing color (16bit 565 BGR)
 1370C|2|Unknown
 1370E|24|Sub Palico name
 13726|30|Unknown
@@ -178,8 +170,8 @@ Offset (Hex)|Size|Description
 13747|9|Unknown
 13750|1|Sub Palico head
 13751|1|Sub Palico chest
-13752|2|Sub Palico coat color
-13754|2|Sub Palico clothing color
+13752|2|Sub Palico coat color (16bit 565 BGR)
+13754|2|Sub Palico clothing color (16bit 565 BGR)
 13756|2|Unknown
 13758|2|Palico leadership forte count
 1375A|2|Palico gighting forte count
@@ -193,23 +185,69 @@ Offset (Hex)|Size|Description
 1376A|2|Palico stamina forte count
 1376C|148|Unknown
 
-##StreetPass Palico Section
+###StreetPass Palico Section
 Offset (Hex)|Size|Description
 ------------|----|-----------
 13800|192|Palico
 
-##StreetPass Guild Quest Section
+###StreetPass Guild Quest Section
 Offset (Hex)|Size|Description
 ------------|----|-----------
 138C0|304|Guild quest
+
+##Palico
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|24|Name
+018|8|Unique ID
+020|4|Coat color (32bit RGBA)
+024|4|Clothing color (32bit RGBA)
+028|1|Coat type
+029|1|Clothing type
+02A|1|Eyes type
+02B|1|Ears type
+02C|1|Tail type
+02D|1|Voice
+02E|1|Forte
+02F|1|Team attack
+030|4|Unknown
+034|2|Equipment type (weapon)
+036|2|Equipment ID (weapon)
+038|2|Equipment type (chest)
+03A|2|Equipment ID (chest)
+03C|2|Equipment type (head)
+03E|2|Equipment ID (head)
+040|2|Palico equipment box index for equipped weapon
+042|2|Palico equipment box index for equipped chest
+044|2|Palico equipment box index for equipped head
+046|2|Unknown
+048|1|Enthusiasm
+049|1|Default greeting
+04A|28|Custom greeting
+068|4|Unknown
+06A|1|Quest skill 1
+06B|1|Quest skill 2
+06C|1|Quest skill 3
+06D|1|Unknown (padding)
+06E|1|Meownster Hunter skill
+06F|1|Casting machine skill
+070|4|Total experience
+074|4|Unknown
+078|8|Namegiver unique ID
+080|24|Namegiver name
+098|24|Unknown
+0B0|8|Former master unique ID
+0B8|24|Former master name
+0D0|24|Unknown
 
 ##Guild Quest
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|24|Original owner name
-025|1|Relic weapon type (0=ig 1=gs 2=sns 3=ln 4=hm 5=bg)
-026|1|Relic armor series (0-5=original 6-11=tri 12-17=freedom)
-027|1|Relic armor type (0=body 1=arms 2=waist 3=legs 4=head)
+018|13|Unknown
+025|1|Weapon type bias (0=ig 1=gs 2=sns 3=ln 4=hm 5=bg)
+026|1|Armor series bias (0-5=original 6-11=tri 12-17=freedom)
+027|1|Armor type bias (0=chest 1=arms 2=waist 3=legs 4=head)
 028|1|Boss monster ID 1
 031|1|Boss monster spawn area 1
 050|1|Boss monster ID 2
