@@ -3,7 +3,7 @@ Equipment structures are 28 bytes long and are used in Challenge Quests and Save
 ##Weapons
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1|Weapon type
+0000|1|Equipment type (0x07=great sword, 0x08=sword and shield, 0x09=hammer...)
 0001|1|Kinsect level (max 0x0B)
 0002|2|Weapon ID
 0004|1|Element value
@@ -31,10 +31,10 @@ Offset (Hex)|Size|Description
 ##Armor
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1|Equipment type
+0000|1|Equipment type (0x01=chest, 0x02=arms, 0x03=waist, 0x04=legs, 0x05=head)
 0001|1|Upgrade level
 0002|2|Equipment ID
-0004|2|Armor pigment
+0004|2|Armor pigment (16bit 565 BGR)
 0006|2|Decoration slot 1
 0008|2|Decoration slot 2
 000A|2|Decoration slot 3
@@ -50,7 +50,7 @@ Offset (Hex)|Size|Description
 ##Talismans
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1|Talisman type (always 0x06)
+0000|1|Equipment type (0x06=talisman)
 0001|1|Number of slots
 0002|2|Talisman ID
 0004|2|Unknown

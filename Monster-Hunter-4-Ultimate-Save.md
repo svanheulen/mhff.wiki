@@ -20,13 +20,13 @@ Offset (Hex)|Size|Description
 00034|4|Funds
 00038|4|Play time
 0003C|4|Unknown (padding)
-00040|28|Equipped [weapon](Monster Huner 4 Ultimate Equipment Structure#weapons)
-0005C|28|Equipped chest armor
-00078|28|Equipped arms armor
-00094|28|Equipped waist armor
-000B0|28|Equipped legs armor
-000CC|28|Equipped head armor
-000E8|28|Equipped talisman
+00040|28|Equipped [weapon](Monster-Huner-4-Ultimate-Equipment-Structure#weapons)
+0005C|28|Equipped chest [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+00078|28|Equipped arms [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+00094|28|Equipped waist [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+000B0|28|Equipped legs [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+000CC|28|Equipped head [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+000E8|28|Equipped [talisman](Monster-Huner-4-Ultimate-Equipment-Structure#talismans)
 00104|2|Equipment box index for equipped weapon
 00106|2|Equipment box index for equipped chest armor
 00108|2|Equipment box index for equipped arms armor
@@ -40,9 +40,9 @@ Offset (Hex)|Size|Description
 ...|...|...
 0173A|2|Item box slot 1400, item ID
 0173C|2|Item box slot 1400, item count
-0173E|28|Equipment box slot 1
+0173E|28|[Equipment](Monster-Huner-4-Ultimate-Equipment-Structure) box slot 1
 ...|...|...
-0BB32|28|Equipment box slot 1500
+0BB32|28|[Equipment](Monster-Huner-4-Ultimate-Equipment-Structure) box slot 1500
 0BB4E|2|Palico equipment box slot 1, equipment type
 0BB50|2|Palico equipment box slot 1, equipment ID
 ...|...|...
@@ -62,15 +62,15 @@ Offset (Hex)|Size|Description
 0CB70|2|Item pouch slot 24, item ID
 0CB72|2|Item pouch slot 24, item count
 0CB74|4404|Unknown
-0DCA8|304|Registered guild quest 1
+0DCA8|304|Registered [guild quest](Monster-Hunter-4-Ultimate-Guild-Quest) 1
 ...|...|...
-0E758|304|Registered guild quest 10
+0E758|304|Registered [guild quest](Monster-Hunter-4-Ultimate-Guild-Quest) 10
 0E888|24|Unknown
 0E8A0|4|Caravan points
 0E8A4|12|Unknown
-0E8B0|264|Expedition (low)
-0E9B8|264|Expedition (high)
-0EAC0|264|Expedition (g-rank)
+0E8B0|264|[Expedition](Monster-Hunter-4-Ultimate-Guild-Quest) (low)
+0E9B8|264|[Expedition](Monster-Hunter-4-Ultimate-Guild-Quest) (high)
+0EAC0|264|[Expedition](Monster-Hunter-4-Ultimate-Guild-Quest) (g-rank)
 0EBC8|1396|Unknown (guild hall hunters?)
 0F13C|2|Palico leadership forte count
 0F13E|2|Palico gighting forte count
@@ -108,13 +108,13 @@ Offset (Hex)|Size|Description
 1262A|2|Completed caravan (high) quests
 1262C|2|Compelted G-rank quests
 1262E|2|Unknown (padding)
-12630|28|Equipped weapon
-1264C|28|Equipped chest armor
-12668|28|Equipped arms armor
-12684|28|Equipped waist armor
-126A0|28|Equipped legs armor
-126BC|28|Equipped head armor
-126D8|28|Equipped talisman
+12630|28|Equipped [weapon](Monster-Huner-4-Ultimate-Equipment-Structure#weapons)
+1264C|28|Equipped chest [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+12668|28|Equipped arms [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+12684|28|Equipped waist [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+126A0|28|Equipped legs [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+126BC|28|Equipped head [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
+126D8|28|Equipped [talisman](Monster-Huner-4-Ultimate-Equipment-Structure#talismans)
 126F4|4|Unity level
 126F8|4|StreetPass tags
 126FC|52|Greeting
@@ -193,7 +193,7 @@ Offset (Hex)|Size|Description
 ###StreetPass Guild Quest Section
 Offset (Hex)|Size|Description
 ------------|----|-----------
-138C0|304|Guild quest
+138C0|304|[Guild quest](Monster-Hunter-4-Ultimate-Guild-Quest)
 
 ##Palico
 Offset (Hex)|Size|Description
@@ -239,48 +239,4 @@ Offset (Hex)|Size|Description
 0B0|8|Former master unique ID
 0B8|24|Former master name
 0D0|24|Unknown
-
-##Guild Quest
-Offset (Hex)|Size|Description
-------------|----|-----------
-000|24|Original owner name
-018|13|Unknown
-025|1|Weapon type bias (0=ig 1=gs 2=sns 3=ln 4=hm 5=bg)
-026|1|Armor series bias (0-5=original 6-11=tri 12-17=freedom)
-027|1|Armor type bias (0=chest 1=arms 2=waist 3=legs 4=head)
-028|1|Boss monster ID 1
-031|1|Boss monster spawn area 1
-050|1|Boss monster ID 2
-059|1|Boss monster spawn area 2
-078|1|gq intruder id
-081|1|gq intruder spawn area
-0F0|1|gq boss1 other area
-0F1|1|gq boss1 sleep area
-0F2|5|gq boss1 spawn subareas
-0F7|1|gq boss2 other area
-0F8|1|gq boss2 sleep area
-0F9|5|gq boss2 spawn subareas
-0FE|1|gq intruder other area
-0FF|1|gq intruder sleep area
-100|5|gq intruder spawn subareas
-114|1|gq area1 map
-115|1|gq area1 entrance
-116|1|gq area1 exit
-118|1|gq area2 map
-119|1|gq area2 entrance
-11A|1|gq area2 exit
-11C|1|gq area3 map
-11D|1|gq area3 entrance
-11E|1|gq area3 exit
-120|1|gq area4 map
-121|1|gq area4 entrance
-122|1|gq area4 exit
-124|1|gq area5 map
-125|1|gq area5 entrance
-126|1|gq area5 exit
-128|1|gq level initial
-129|1|gq level
-12B|1|gq boss1 frenzy(1frenzyStart? 3frenzy 9apex)
-12C|1|gq boss2 frenzy
-12D|1|gq intruder frenzy
 
