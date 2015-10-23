@@ -20,7 +20,7 @@ Offset (Hex)|Size|Description
 00034|4|Funds
 00038|4|Play time
 0003C|4|Unknown (padding)
-00040|28|Equipped weapon
+00040|28|Equipped [weapon](Monster Huner 4 Ultimate Equipment Structure#weapons)
 0005C|28|Equipped chest armor
 00078|28|Equipped arms armor
 00094|28|Equipped waist armor
@@ -49,7 +49,7 @@ Offset (Hex)|Size|Description
 0C4AA|2|Palico equipment box slot 600, equipment type
 0C4AC|2|Palico equipment box slot 600, equipment ID
 0C4AE|2|Unknown (padding)
-0C4B0|232|Main Palico
+0C4B0|232|Main [Palico](#palico)
 0C598|1372|Unknown
 0CAF4|2|Gunner pouch slot 1, item ID
 0CAF6|2|Gunner pouch slot 1, item count
@@ -83,12 +83,12 @@ Offset (Hex)|Size|Description
 0F14C|2|Palico launching forte count
 0F14E|2|Palico stamina forte count
 0F150|488|Unknown
-0F338|232|First stringer Palico 1
+0F338|232|First stringer [Palico](#palico) 1
 ...|...|...
-0F6D8|232|First stringer Palico 5
-0F7C0|232|Reserve Palico 1
+0F6D8|232|First stringer [Palico](#palico) 5
+0F7C0|232|Reserve [Palico](#palico) 1
 ...|...|...
-12428|232|Reserve Palico 50
+12428|232|Reserve [Palico](#palico) 50
 12510|240|Unknown
 
 ###Guild Card Section
