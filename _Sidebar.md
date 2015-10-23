@@ -8,4 +8,5 @@
     * [Texture Format](Monster-Hunter-4-Ultimate-Textures)
   * DLC
     * [Encryption Format](Monster-Hunter-4-Ultimate-DLC-Encryption)
+    * [Palico Format](Monster-Hunter-4-Ultimate-DLC-Palicos)
 
