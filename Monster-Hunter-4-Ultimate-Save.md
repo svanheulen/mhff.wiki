@@ -20,13 +20,13 @@ Offset (Hex)|Size|Description
 00034|4|Funds
 00038|4|Play time
 0003C|4|Unknown (padding)
-00040|28|Equipped [weapon](Monster-Huner-4-Ultimate-Equipment-Structure#weapons)
-0005C|28|Equipped chest [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-00078|28|Equipped arms [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-00094|28|Equipped waist [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-000B0|28|Equipped legs [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-000CC|28|Equipped head [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-000E8|28|Equipped [talisman](Monster-Huner-4-Ultimate-Equipment-Structure#talismans)
+00040|28|Equipped [weapon](Monster-Hunter-4-Ultimate-Equipment-Structure#weapons)
+0005C|28|Equipped chest [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+00078|28|Equipped arms [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+00094|28|Equipped waist [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+000B0|28|Equipped legs [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+000CC|28|Equipped head [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+000E8|28|Equipped [talisman](Monster-Hunter-4-Ultimate-Equipment-Structure#talismans)
 00104|2|Equipment box index for equipped weapon
 00106|2|Equipment box index for equipped chest armor
 00108|2|Equipment box index for equipped arms armor
@@ -40,9 +40,9 @@ Offset (Hex)|Size|Description
 ...|...|...
 0173A|2|Item box slot 1400, item ID
 0173C|2|Item box slot 1400, item count
-0173E|28|[Equipment](Monster-Huner-4-Ultimate-Equipment-Structure) box slot 1
+0173E|28|[Equipment](Monster-Hunter-4-Ultimate-Equipment-Structure) box slot 1
 ...|...|...
-0BB32|28|[Equipment](Monster-Huner-4-Ultimate-Equipment-Structure) box slot 1500
+0BB32|28|[Equipment](Monster-Hunter-4-Ultimate-Equipment-Structure) box slot 1500
 0BB4E|2|Palico equipment box slot 1, equipment type
 0BB50|2|Palico equipment box slot 1, equipment ID
 ...|...|...
@@ -108,13 +108,13 @@ Offset (Hex)|Size|Description
 1262A|2|Completed caravan (high) quests
 1262C|2|Compelted G-rank quests
 1262E|2|Unknown (padding)
-12630|28|Equipped [weapon](Monster-Huner-4-Ultimate-Equipment-Structure#weapons)
-1264C|28|Equipped chest [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-12668|28|Equipped arms [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-12684|28|Equipped waist [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-126A0|28|Equipped legs [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-126BC|28|Equipped head [armor](Monster-Huner-4-Ultimate-Equipment-Structure#armor)
-126D8|28|Equipped [talisman](Monster-Huner-4-Ultimate-Equipment-Structure#talismans)
+12630|28|Equipped [weapon](Monster-Hunter-4-Ultimate-Equipment-Structure#weapons)
+1264C|28|Equipped chest [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+12668|28|Equipped arms [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+12684|28|Equipped waist [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+126A0|28|Equipped legs [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+126BC|28|Equipped head [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
+126D8|28|Equipped [talisman](Monster-Hunter-4-Ultimate-Equipment-Structure#talismans)
 126F4|4|Unity level
 126F8|4|StreetPass tags
 126FC|52|Greeting
