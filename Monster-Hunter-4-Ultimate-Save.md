@@ -18,8 +18,8 @@ Offset (Hex)|Size|Description
 0002C|4|Hunter rank
 00030|4|Total HR points
 00034|4|Funds
-00038|4|Play time
-0003C|4|Unknown (padding)
+00038|4|Play time (MH4G)
+0003C|4|Play time (MH4)
 00040|28|Equipped [weapon](Monster-Hunter-4-Ultimate-Equipment-Structure#weapons)
 0005C|28|Equipped chest [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
 00078|28|Equipped arms [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
@@ -106,8 +106,8 @@ Offset (Hex)|Size|Description
 12626|2|Completed guild quests
 12628|2|Completed arena quests
 1262A|2|Completed caravan (high) quests
-1262C|2|Compelted G-rank quests
-1262E|2|Unknown (padding)
+1262C|2|Completed G-rank quests
+1262E|2|Unknown (completed something?)
 12630|28|Equipped [weapon](Monster-Hunter-4-Ultimate-Equipment-Structure#weapons)
 1264C|28|Equipped chest [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
 12668|28|Equipped arms [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
@@ -117,8 +117,7 @@ Offset (Hex)|Size|Description
 126D8|28|Equipped [talisman](Monster-Hunter-4-Ultimate-Equipment-Structure#talismans)
 126F4|4|Unity level
 126F8|4|StreetPass tags
-126FC|52|Greeting
-12730|74|Unknown (padding?)
+126FC|126|Greeting
 1277A|1|Gender
 1277B|1|Face
 1277C|1|Voice
@@ -133,11 +132,13 @@ Offset (Hex)|Size|Description
 12786|2|Hair color
 12788|2|Features color
 1278A|2|Skin tone
-1278C|8|Unknown
-12794|32|Weapon use count (caravan)
-127B4|32|Weapon use count (guild hall)
-127D4|32|Weapon use count (arena)
-127F4|4|Unknown (padding?)
+1278C|8|Unique ID
+12794|1|Unknown
+12795|1|Unknown
+12796|32|Weapon use count (caravan)
+127B6|32|Weapon use count (guild hall)
+127D6|32|Weapon use count (arena)
+127F6|2|Unknown (padding)
 127F8|4|Play time
 127FC|160|Hunter's journal 1
 ...|...|...
@@ -149,30 +150,15 @@ Offset (Hex)|Size|Description
 131A4|20|Arena log 1
 ...|...|...
 132D0|20|Arena log 16
-132E4|990|Unknown
+132E4|144|Unknown (16 items, 9 bytes each)
+13374|832|Unknown (26 items, 32 bytes each)
+136B4|4|Unknown
+136B8|4|Main Palico total experience
+136BC|5|Unknown (ability?)
+136C1|1|Unknown (team attack?)
 136C2|2|Main Palico weapon
-136C4|24|Main Palico name
-136DC|30|Unknown
-136FA|1|Main Palico clothing (bit 0), ears (bits 1-2), tail types (bits 3-4)
-136FB|1|Main Palico eye type
-136FC|1|Main Palico coat type
-136FD|9|Unknown
-13706|1|Main Palico head
-13707|1|Main Palico chest
-13708|2|Main Palico coat color (16bit 565 BGR)
-1370A|2|Main Palico clothing color (16bit 565 BGR)
-1370C|2|Unknown
-1370E|24|Sub Palico name
-13726|30|Unknown
-13744|1|Sub Palico clothing (bit 0), ears (bits 1-2), tail types (bits 3-4)
-13745|1|Sub Palico eye type
-13746|1|Sub Palico coat type
-13747|9|Unknown
-13750|1|Sub Palico head
-13751|1|Sub Palico chest
-13752|2|Sub Palico coat color (16bit 565 BGR)
-13754|2|Sub Palico clothing color (16bit 565 BGR)
-13756|2|Unknown
+136C4|74|Main [Palico](#guild-card-palico)
+1370E|74|Sub [Palico](#guild-card-palico)
 13758|2|Palico leadership forte count
 1375A|2|Palico gighting forte count
 1375C|2|Palico protection forte count
@@ -183,7 +169,8 @@ Offset (Hex)|Size|Description
 13766|2|Palico treasure forte count
 13768|2|Palico launching forte count
 1376A|2|Palico stamina forte count
-1376C|148|Unknown
+1376C|6|Unknown (padding)
+13772|142|Unknown
 
 ###StreetPass Palico Section
 Offset (Hex)|Size|Description
@@ -209,8 +196,9 @@ Offset (Hex)|Size|Description
 02C|1|Tail type
 02D|1|Voice
 02E|1|Forte
-02F|1|Team attack
-030|4|Unknown
+02F|1|Unknown (team attack?)
+030|2|Unknown
+032|2|Unknown (sub [xxx2], rest [4xxx], train [5xxx], deploy [Cxxx])
 034|2|Equipment type (weapon)
 036|2|Equipment ID (weapon)
 038|2|Equipment type (chest)
@@ -223,12 +211,12 @@ Offset (Hex)|Size|Description
 046|2|Unknown
 048|1|Enthusiasm
 049|1|Default greeting
-04A|28|Custom greeting
-068|4|Unknown
-06A|1|Quest skill 1
-06B|1|Quest skill 2
-06C|1|Quest skill 3
-06D|1|Unknown (padding)
+04A|30|Custom greeting
+068|2|Unknown
+06A|1|Forte skill 1, quest skill 1
+06B|1|Forte skill 2, quest skill 2
+06C|1|Forte skill 3, quest skill 3
+06D|1|Forte skill 4
 06E|1|Meownster Hunter skill
 06F|1|Casting machine skill
 070|4|Total experience
@@ -239,4 +227,53 @@ Offset (Hex)|Size|Description
 0B0|8|Former master unique ID
 0B8|24|Former master name
 0D0|24|Unknown
+
+##Hunter's Journal
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|1|Day
+001|1|Month
+002|2|Year
+...|...|...
+
+##Monster Log
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|2|Kill count
+002|2|Capture count
+004|2|Largest size
+006|2|Smallest size
+008|2|Crowns
+
+##Arena Log
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|4|Log 1
+004|4|Log 2
+008|4|Log 3
+00C|4|Log 4
+010|4|Log 5
+
+##Guild Card Palico
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|24|Name
+018|30|Custom greeting
+036|1|Clothing type (bit 0), ears type (bits 1-2), tail type (bits 3-4)
+037|1|Eye type
+038|1|Coat type
+039|1|Voice
+03A|1|Default greeting
+03B|1|Forte
+03C|1|Forte skill 1
+03D|1|Forte skill 2, quest skill 1
+03E|1|Forte skill 3, quest skill 2
+03F|1|Forte skill 4, quest skill 3
+040|1|Meownster Hunter skill
+041|1|Casting machine skill
+042|1|Equipment ID (head)
+043|1|Equipment ID (chest)
+044|2|Coat color (16bit 565 BGR)
+046|2|Clothing color (16bit 565 BGR)
+048|2|Unknown (= Palico @ 032)
 
