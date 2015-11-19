@@ -169,7 +169,9 @@ Offset (Hex)|Size|Description
 13766|2|Palico treasure forte count
 13768|2|Palico launching forte count
 1376A|2|Palico stamina forte count
-1376C|6|Unknown (padding)
+1376C|4|Unknown
+13770|1|Unknown
+13771|1|Unknown (determines if greeting is 0x36 or 0x7e bytes long)
 13772|142|Unknown
 
 ###StreetPass Palico Section
@@ -216,7 +218,7 @@ Offset (Hex)|Size|Description
 06A|1|Forte skill 1, quest skill 1
 06B|1|Forte skill 2, quest skill 2
 06C|1|Forte skill 3, quest skill 3
-06D|1|Forte skill 4
+06D|1|Forte skill 4, signature skill
 06E|1|Meownster Hunter skill
 06F|1|Casting machine skill
 070|4|Total experience

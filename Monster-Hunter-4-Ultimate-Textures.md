@@ -1,35 +1,32 @@
-## Header Format
+##TEX Header
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Magic
+0004|4|Version (bits 0-11), unknown (bits 12-23), size shift (bits 24-27), [cube map](#cube-map-data) (bits 28-31)
+0008|4|Mipmap count (bits 0-5), width (bits 6-18), height (bits 19-31)
+000C|1|[Texture count](#texture-offsets)
+000D|1|[Color type](#pixel-data)
+000E|2|Unknown (bits 0-12), padding (13-15)
 
-```C
-char[4] magic = "TEX\x00";
-bit[12] constant = 0xA5;
-bit[12] unknown1;
-bit[4] size_shift;
-bit[4] unknown2;
+##Cube Map Data
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|108|Unknown
 
-bit[6] mipmap_count;
-bit[13] width;
-bit[13] height;
+##Texture Offsets
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Offset to [pixel data](#pixel-data)
 
-bit[8] unknown3;
-bit[8] unknown4;
-bit[13] unknown5;
-bit[3] padding;
-```
+##Pixel Data
+Color Type|Description
+----------|-----------
+0001|16 bits per pixel, 4444 ABGR
+0002|16 bits per pixel, 1555 ABGR
+0003|32 bits per pixel, 8888 ABGR
+0004|16 bits per pixel, 565 BGR
+0005|8 bits per pixel, 8 L
+0007|16 bits per pixel, 88 AL
+000B|8 bytes per block, ETC1
+000C|16 bytes per block, 4bit alpha with ETC1
 
-The width, height and unknown5 are left shifted by the value in size_shift. The mipmap_count is the number of mipmaps in the texture including the main image and it is multiplied by the value in unknown3.
-
-The value in unknown1 is checked to see if it's 0x40, 0x80 or 0x100, and the value in unknown2 is checked to see if it's 6.
-
-After that there are a number of 32bit integers equal to the mipmap_count that give the offsets of each mipmap in the file. And after that is the actual pixel data.
-
-## Pixel Data
-
-There seems to be many different pixel formats, and I believe the unknown4 value in the header indicates the format.
-
-When unknown4 is 11, the image is encoded with ETC1. It's also tiled in 4x4 blocks of the ETC1 blocks.
-When unknown4 is 12, the image is encoded with ETC1 and also includes 4bit alpha for each pixel. The first 8 bytes before each ETC1 block is the alpha data.
-
-## Code
-
-Looking at the disassembled code for Monster Hunter 4G, the function that parses the TEX header starts at 0x00B9945C
