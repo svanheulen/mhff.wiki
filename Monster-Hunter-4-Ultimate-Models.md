@@ -32,7 +32,7 @@ Offset (Hex)|Size|Description
 
 ##Bones
 
-#Section 1
+###Section 1
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1|Unknown
@@ -45,7 +45,7 @@ Offset (Hex)|Size|Description
 0010|4|Unknown
 0014|4|Unknown
 
-#Section 2
+###Section 2
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown
@@ -65,7 +65,7 @@ Offset (Hex)|Size|Description
 0038|4|Unknown
 003C|4|Unknown
 
-#Section 3
+###Section 3
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown
@@ -85,12 +85,12 @@ Offset (Hex)|Size|Description
 0038|4|Unknown
 003C|4|Unknown
 
-#Section 4
+###Section 4
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|256|Unkown
 
-#Section 5
+###Section 5
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|24|Unknown
