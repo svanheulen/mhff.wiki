@@ -1,7 +1,4 @@
 Welcome to the Monster Hunter File Format wiki!
 
-[[Monster Hunter 4 Ultimate Textures]]
+Topics are organized in the sidebar to the right.
 
-[[Monster Hunter 4 Ultimate Models]]
-
-[[Monster Hunter 4 Ultimate Quests]]
