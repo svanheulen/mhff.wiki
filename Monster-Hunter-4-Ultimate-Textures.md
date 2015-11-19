@@ -21,12 +21,16 @@ Offset (Hex)|Size|Description
 ##Pixel Data
 Color Type|Description
 ----------|-----------
-0001|16 bits per pixel, 4444 ABGR
-0002|16 bits per pixel, 1555 ABGR
-0003|32 bits per pixel, 8888 ABGR
-0004|16 bits per pixel, 565 BGR
-0005|8 bits per pixel, 8 L
-0007|16 bits per pixel, 88 AL
-000B|8 bytes per block, ETC1
-000C|16 bytes per block, 4bit alpha with ETC1
+01|16 bits per pixel, 4444 ABGR
+02|16 bits per pixel, 1555 ABGR
+03|32 bits per pixel, 8888 ABGR
+04|16 bits per pixel, 565 BGR
+05|8 bits per pixel, 8 L
+07|16 bits per pixel, 88 AL
+0B|8 bytes per block, ETC1
+0C|16 bytes per block, 4bit alpha with ETC1
+0E|4 bits per pixel, 4 L
+0F|4 bits per pixel, 4 L
+10|8 bits per pixel, 8 L
+11|24 bits per pixel, 888 BGR
 
