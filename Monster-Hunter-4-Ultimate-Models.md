@@ -93,7 +93,8 @@ Offset (Hex)|Size|Description
 ###Section 5
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|24|Unknown
+0000|4|Unknown count
+0004|24|Unknown
 
 ##Material Names
 Offset (Hex)|Size|Description
