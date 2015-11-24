@@ -1,4 +1,4 @@
-##MIB Header
+##Header
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to the flags in this header

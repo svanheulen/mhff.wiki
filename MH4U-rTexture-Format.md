@@ -1,8 +1,8 @@
-##TEX Header
+##Header
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Magic
-0004|4|Version (bits 0-11), unknown (bits 12-23), size shift (bits 24-27), [cube map](#cube-map-data) (bits 28-31)
+0004|4|Format version (bits 0-11), unknown (bits 12-23), size shift (bits 24-27), [cube map](#cube-map-data) (bits 28-31)
 0008|4|Mipmap count (bits 0-5), width (bits 6-18), height (bits 19-31)
 000C|1|[Texture count](#texture-offsets)
 000D|1|[Color type](#pixel-data)

@@ -1,4 +1,6 @@
 ##"card1" Format
+Offset (Hex)|Size|Description
+------------|----|-----------
 00000|24|Unknown
 00018|4608|Guild card 1
 ...|...|...

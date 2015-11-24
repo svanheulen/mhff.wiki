@@ -1,8 +1,8 @@
-##ARC Header
+##Header
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Magic
-0004|2|Version
+0004|2|Format version
 0006|2|[File count](#file-entry)
 0008|4|Unknown
 
