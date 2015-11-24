@@ -20,13 +20,13 @@ Offset (Hex)|Size|Description
 00034|4|Funds
 00038|4|Play time (MH4G)
 0003C|4|Play time (MH4)
-00040|28|Equipped [weapon](Monster-Hunter-4-Ultimate-Equipment-Structure#weapons)
-0005C|28|Equipped chest [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-00078|28|Equipped arms [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-00094|28|Equipped waist [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-000B0|28|Equipped legs [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-000CC|28|Equipped head [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-000E8|28|Equipped [talisman](Monster-Hunter-4-Ultimate-Equipment-Structure#talismans)
+00040|28|Equipped [weapon](MH4U-Equipment-Structure#weapons)
+0005C|28|Equipped chest [armor](MH4U-Equipment-Structure#armor)
+00078|28|Equipped arms [armor](MH4U-Equipment-Structure#armor)
+00094|28|Equipped waist [armor](MH4U-Equipment-Structure#armor)
+000B0|28|Equipped legs [armor](MH4U-Equipment-Structure#armor)
+000CC|28|Equipped head [armor](MH4U-Equipment-Structure#armor)
+000E8|28|Equipped [talisman](MH4U-Equipment-Structure#talismans)
 00104|2|Equipment box index for equipped weapon
 00106|2|Equipment box index for equipped chest armor
 00108|2|Equipment box index for equipped arms armor
@@ -40,9 +40,9 @@ Offset (Hex)|Size|Description
 ...|...|...
 0173A|2|Item box slot 1400, item ID
 0173C|2|Item box slot 1400, item count
-0173E|28|[Equipment](Monster-Hunter-4-Ultimate-Equipment-Structure) box slot 1
+0173E|28|[Equipment](MH4U-Equipment-Structure) box slot 1
 ...|...|...
-0BB32|28|[Equipment](Monster-Hunter-4-Ultimate-Equipment-Structure) box slot 1500
+0BB32|28|[Equipment](MH4U-Equipment-Structure) box slot 1500
 0BB4E|2|Palico equipment box slot 1, equipment type
 0BB50|2|Palico equipment box slot 1, equipment ID
 ...|...|...
@@ -62,15 +62,15 @@ Offset (Hex)|Size|Description
 0CB70|2|Item pouch slot 24, item ID
 0CB72|2|Item pouch slot 24, item count
 0CB74|4404|Unknown
-0DCA8|304|Registered [guild quest](Monster-Hunter-4-Ultimate-Guild-Quest) 1
+0DCA8|304|Registered [guild quest](MH4U-Guild-Quest-Structure) 1
 ...|...|...
-0E758|304|Registered [guild quest](Monster-Hunter-4-Ultimate-Guild-Quest) 10
+0E758|304|Registered [guild quest](MH4U-Guild-Quest-Structure) 10
 0E888|24|Unknown
 0E8A0|4|Caravan points
 0E8A4|12|Unknown
-0E8B0|264|[Expedition](Monster-Hunter-4-Ultimate-Guild-Quest) (low)
-0E9B8|264|[Expedition](Monster-Hunter-4-Ultimate-Guild-Quest) (high)
-0EAC0|264|[Expedition](Monster-Hunter-4-Ultimate-Guild-Quest) (g-rank)
+0E8B0|264|[Expedition](MH4U-Guild-Quest-Structure) (low)
+0E9B8|264|[Expedition](MH4U-Guild-Quest-Structure) (high)
+0EAC0|264|[Expedition](MH4U-Guild-Quest-Structure) (g-rank)
 0EBC8|1396|Unknown (guild hall hunters?)
 0F13C|2|Palico leadership forte count
 0F13E|2|Palico gighting forte count
@@ -108,13 +108,13 @@ Offset (Hex)|Size|Description
 1262A|2|Completed caravan (high) quests
 1262C|2|Completed G-rank quests
 1262E|2|Unknown (completed something?)
-12630|28|Equipped [weapon](Monster-Hunter-4-Ultimate-Equipment-Structure#weapons)
-1264C|28|Equipped chest [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-12668|28|Equipped arms [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-12684|28|Equipped waist [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-126A0|28|Equipped legs [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-126BC|28|Equipped head [armor](Monster-Hunter-4-Ultimate-Equipment-Structure#armor)
-126D8|28|Equipped [talisman](Monster-Hunter-4-Ultimate-Equipment-Structure#talismans)
+12630|28|Equipped [weapon](MH4U-Equipment-Structure#weapons)
+1264C|28|Equipped chest [armor](MH4U-Equipment-Structure#armor)
+12668|28|Equipped arms [armor](MH4U-Equipment-Structure#armor)
+12684|28|Equipped waist [armor](MH4U-Equipment-Structure#armor)
+126A0|28|Equipped legs [armor](MH4U-Equipment-Structure#armor)
+126BC|28|Equipped head [armor](MH4U-Equipment-Structure#armor)
+126D8|28|Equipped [talisman](MH4U-Equipment-Structure#talismans)
 126F4|4|Unity level
 126F8|4|StreetPass tags
 126FC|126|Greeting
@@ -182,7 +182,7 @@ Offset (Hex)|Size|Description
 ###StreetPass Guild Quest Section
 Offset (Hex)|Size|Description
 ------------|----|-----------
-138C0|304|[Guild quest](Monster-Hunter-4-Ultimate-Guild-Quest)
+138C0|304|[Guild quest](MH4U-Guild-Quest-Structure)
 
 ##Palico
 Offset (Hex)|Size|Description

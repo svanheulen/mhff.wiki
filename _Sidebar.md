@@ -1,21 +1,20 @@
 * Monster Hunter 4 Ultimate
   * User Save Data
-    * [Encryption Format](Monster-Hunter-4-Ultimate-Save-Data-Encryption)
-    * ["system" Format](Monster-Hunter-4-Ultimate-Save-Data-system)
-    * ["user1" Format](Monster-Hunter-4-Ultimate-Save)
+    * Encryption
+    * system
+    * [user1](MH4U-user1-Format)
   * Extra Data
-    * [Encryption Format](Monster-Hunter-4-Ultimate-Extra-Data-Encryption)
-    * ["card1" Format](Monster-Hunter-4-Ultimate-Save-Data-card1)
-    * ["cardbox" Format](Monster-Hunter-4-Ultimate-Extra-Data-cardbox)
-    * ["otomo1" Format](Monster-Hunter-4-Ultimate-Extra-Data-otomo1)
-    * ["quest1" Format](Monster-Hunter-4-Ultimate-Extra-Data-quest1)
+    * Encryption
+    * [card1](MH4U-card1-Format)
+    * cardbox
+    * otomo1
+    * quest1
   * RomFS
-    * [Archive Format](Monster-Hunter-4-Ultimate-Archives)
-    * [Quest Format](Monster-Hunter-4-Ultimate-Quests)
-    * [Model Format](Monster-Hunter-4-Ultimate-Models)
-    * [Material Format](Monster-Hunter-4-Ultimate-Materials)
-    * [Texture Format](Monster-Hunter-4-Ultimate-Textures)
+    * [Archive](MH4U-rArchive-Format)
+    * [Quest](MH4U-rQuestData-Format)
+    * [Model](MH4U-rModel-Format)
+    * [Material](MH4U-rMaterial-Format)
+    * [Texture](MH4U-rTexture-Format)
   * DLC
-    * [Encryption Format](Monster-Hunter-4-Ultimate-DLC-Encryption)
-    * [Palico Format](Monster-Hunter-4-Ultimate-DLC-Palicos)
-
+    * [Encryption](MH4U-DLC-Encryption)
+    * [Palico](MH4U-DLC-Palico-Format)
