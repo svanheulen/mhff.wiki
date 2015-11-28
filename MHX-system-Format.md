@@ -51,5 +51,5 @@ Offset (Hex)|Size|Description
 18777|863669|Unknown
 
 ##Items
-Items lists are bit packed, with each item being 18 bits long. The lower 11 bits is the item ID and the upper 7 bits is the count.
+Item lists are bit packed with each item being 18 bits long. The 11 low bits are the item ID and the 7 high bits are the item count.
 
