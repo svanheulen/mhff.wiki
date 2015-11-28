@@ -16,6 +16,21 @@ Offset (Hex)|Size|Description
 00020|4|Play time
 00024|4|Funds
 ...|...|...
+00268|4|Armor pigment
+0026C|4|Armor pigment
+00270|4|Armor pigment
+00274|4|Armor pigment
+00278|4|Armor pigment
+0027C|4|Armor pigment
+00280|4|Hair color
+00284|4|Features color
+00288|4|Clothing color
+0028C|4|Unknown color
+...|...|...
+0147A|4|Funds
+0147E|4|Unknown
+01482|4|Academy points
+...|...|...
 04667|36|Equipment box slot 1
 ...|...|...
 10B32|36|Equipment box slot 1400
