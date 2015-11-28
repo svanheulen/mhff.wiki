@@ -15,7 +15,7 @@ Offset (Hex)|Size|Description
 00000|32|Name
 00020|4|Play time
 00024|4|Funds
-...|...|...
+00028|576|Unknown
 00268|4|Armor pigment
 0026C|4|Armor pigment
 00270|4|Armor pigment
@@ -26,16 +26,26 @@ Offset (Hex)|Size|Description
 00284|4|Features color
 00288|4|Clothing color
 0028C|4|Unknown color
+00290|3150|Unknown
+00EDE|170|Item set 1
 ...|...|...
+01384|170|Item set 8
+0142E|76|Unknown
 0147A|4|Funds
 0147E|4|Unknown
 01482|4|Academy points
-...|...|...
+01486|12769|Unknown
 04667|36|Equipment box slot 1
 ...|...|...
 10B32|36|Equipment box slot 1400
 10B47|36|Palico equipment box slot 1
 ...|...|...
 16D93|36|Palico equipment box slot 700
+16DB7|136|Equipment set 1
 ...|...|...
+1826F|136|Equipment set 40
+182F7|48|Unknown set 1
+...|...|...
+18747|48|Unknown set 24
+18777|863669|Unknown
 
