@@ -26,6 +26,7 @@ Color Type|Description
 03|32 bits per pixel, 8888 ABGR
 04|16 bits per pixel, 565 BGR
 05|8 bits per pixel, 8 L
+06|8 bits per pixel, (unknown, new in MHX)
 07|16 bits per pixel, 88 AL
 0B|8 bytes per block, ETC1
 0C|16 bytes per block, 4bit alpha with ETC1
