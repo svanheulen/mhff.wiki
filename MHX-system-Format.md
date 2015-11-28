@@ -25,12 +25,13 @@ Offset (Hex)|Size|Description
 00280|4|Hair color
 00284|4|Features color
 00288|4|Clothing color
-0028C|4|Unknown color
-00290|3150|Unknown
+0028C|4|Unknown
+00290|3150|[Item](#items) box slots 1-1400
 00EDE|170|Item set 1
 ...|...|...
 01384|170|Item set 8
-0142E|76|Unknown
+0142E|72|Inventory [item](#items) slots 1-32
+01476|4|Unknown
 0147A|4|Funds
 0147E|4|Unknown
 01482|4|Academy points
@@ -48,4 +49,7 @@ Offset (Hex)|Size|Description
 ...|...|...
 18747|48|Unknown set 24
 18777|863669|Unknown
+
+##Items
+Items lists are bit packed, with each item being 18 bits long. The lower 11 bits is the item ID and the upper 7 bits is the count.
 
