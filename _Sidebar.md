@@ -1,3 +1,13 @@
+* Monster Hunter X
+  * Extra Data
+    * [system](MHX-system-Format)
+  * RomFS
+    * [Archive](MH4U-rArchive-Format)
+    * [Model](MH4U-rModel-Format)
+    * [Material](MH4U-rMaterial-Format)
+    * [Texture](MH4U-rTexture-Format)
+  * DLC
+    * Encryption
 * Monster Hunter 4 Ultimate
   * User Save Data
     * Encryption
@@ -18,13 +28,3 @@
   * DLC
     * [Encryption](MH4U-DLC-Encryption)
     * [Palico](MH4U-DLC-Palico-Format)
-* Monster Hunter X
-  * Extra Data
-    * system
-  * RomFS
-    * [Archive](MH4U-rArchive-Format)
-    * [Model](MH4U-rModel-Format)
-    * [Material](MH4U-rMaterial-Format)
-    * [Texture](MH4U-rTexture-Format)
-  * DLC
-    * Encryption
