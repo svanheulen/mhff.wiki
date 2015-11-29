@@ -4,7 +4,7 @@ Offset (Hex)|Size|Description
 00000|4|Unknown
 00004|4|Unknown
 00008|4|Offset to unknown
-0000C|4|Offset to unknown
+0000C|4|Offset to DLC
 00010|4|Offset to first [character](#character)
 00014|4|Offset to second [character](#character)
 00018|4|Offset to third [character](#character)
@@ -45,9 +45,9 @@ Offset (Hex)|Size|Description
 16DB7|136|Equipment set 1
 ...|...|...
 1826F|136|Equipment set 40
-182F7|48|Unknown set 1
+182F7|48|Palico equipment set 1
 ...|...|...
-18747|48|Unknown set 24
+18747|48|Palico equipment set 24
 18777|863669|Unknown
 
 ##Items
