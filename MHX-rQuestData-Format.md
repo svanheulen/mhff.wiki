@@ -5,7 +5,13 @@ Offset (Hex)|Size|Description
 0004|4|Unknown (int, 1)
 0008|4|Unknown
 000C|4|Quest ID
-0010|296|Unknown
+0010|110|Unknown
+007E|21|Boss monster 1
+0093|21|Boss monster 2
+00A8|21|Boss monster 3
+00BD|21|Boss monster 4
+00D2|21|Boss monster 5
+00E7|81|Unknown
 0138|68|[File reference](#file-reference) to messages
 017C|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 1
 01C0|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 2
