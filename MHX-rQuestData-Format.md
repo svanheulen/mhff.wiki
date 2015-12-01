@@ -5,7 +5,12 @@ Offset (Hex)|Size|Description
 0004|4|Unknown (int, 1)
 0008|4|Unknown
 000C|4|Quest ID
-0010|110|Unknown
+0010|51|Unknown
+0043|4|Fee
+0047|4|Unknown
+004B|4|Main objective reward
+004F|4|Subquest reward
+0053|43|Unknown
 007E|21|Boss monster 1
 0093|21|Boss monster 2
 00A8|21|Boss monster 3
