@@ -1,0 +1,31 @@
+##Header
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|Unknown (float, 200.6)
+0004|4|Unknown (int, 1)
+0008|4|Unknown
+000C|4|Quest ID
+0010|296|Unknown
+0138|68|[File reference](#file-reference) to messages
+017C|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 1
+01C0|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 2
+0204|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 3
+0248|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 4
+028C|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 5
+02D0|68|[File reference](#file-reference) to small monsters 1
+0314|68|[File reference](#file-reference) to small monsters 2
+0358|68|[File reference](#file-reference) to small monsters 3
+039C|68|[File reference](#file-reference) to [reward box](MHX-rRem-Format) 1
+03E0|68|[File reference](#file-reference) to [reward box](MHX-rRem-Format) 2
+0424|68|[File reference](#file-reference) to [reward box](MHX-rRem-Format) 3
+0468|68|[File reference](#file-reference) to [reward box](MHX-rRem-Format) 4
+04AC|68|[File reference](#file-reference) to [reward box](MHX-rRem-Format) 5
+04F0|68|[File reference](#file-reference) to [supply box](MHX-rSupplyList-Format)
+0534|4|Unknown
+
+##File Reference
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|4|File type code
+0004|64|File path
+
