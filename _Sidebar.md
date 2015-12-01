@@ -3,6 +3,11 @@
     * [system](MHX-system-Format)
   * RomFS
     * [Archive](MH4U-rArchive-Format)
+    * Quest
+    * [Boss Monster](MHX-rSetEmMain-Format)
+    * Small Monster
+    * [Supply Box](MHX-rSupplyList-Format)
+    * [Reward Box](MHX-rRem-Format)
     * [Model](MH4U-rModel-Format)
     * [Material](MH4U-rMaterial-Format)
     * [Texture](MH4U-rTexture-Format)

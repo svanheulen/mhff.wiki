@@ -15,7 +15,23 @@ Offset (Hex)|Size|Description
 00000|32|Name
 00020|4|Play time
 00024|4|Funds
-00028|576|Unknown
+00028|228|Unknown
+0010C|48|Equipped weapon
+0013C|48|Equipped head
+0016C|48|Equipped chest
+0019C|48|Equipped arms
+001CC|48|Equipped waist
+001FC|48|Equipped legs
+0022C|48|Equipped talisman
+0025C|1|Unknown
+0025D|1|Unknown
+0025E|1|Eye color
+0025F|1|Clothing
+00260|1|Unknown
+00261|1|Unknown
+00262|1|Hairstyle
+00263|1|Unknown
+00264|4|Unknown
 00268|4|Armor pigment
 0026C|4|Armor pigment
 00270|4|Armor pigment
