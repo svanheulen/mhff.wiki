@@ -16,7 +16,13 @@ Offset (Hex)|Size|Description
 00A8|21|Boss monster 3
 00BD|21|Boss monster 4
 00D2|21|Boss monster 5
-00E7|81|Unknown
+00E7|72|Unknown
+012F|1|Quest icon 1
+0130|1|Quest icon 2
+0131|1|Quest icon 3
+0132|1|Quest icon 4
+0133|1|Quest icon 5
+0134|4|Unknown
 0138|68|[File reference](#file-reference) to messages
 017C|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 1
 01C0|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 2
