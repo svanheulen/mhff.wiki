@@ -10,7 +10,9 @@ Offset (Hex)|Size|Description
 0047|4|Unknown
 004B|4|Main objective reward
 004F|4|Subquest reward
-0053|43|Unknown
+0053|12|Unknown
+005F|4|Hunter Rank Points
+0061|27|Unknown
 007E|21|Boss monster 1
 0093|21|Boss monster 2
 00A8|21|Boss monster 3
