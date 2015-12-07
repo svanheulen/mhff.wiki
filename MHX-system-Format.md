@@ -51,7 +51,11 @@ Offset (Hex)|Size|Description
 0147A|4|Funds
 0147E|4|Unknown
 01482|4|Academy points
-01486|12769|Unknown
+01486|4|Beruna points
+0148A|4|Kokoto points
+0148E|4|Pokke points
+01492|4|Yukumo points
+01496|12753|Unknown
 04667|36|Equipment box slot 1
 ...|...|...
 10B32|36|Equipment box slot 1400
@@ -64,7 +68,20 @@ Offset (Hex)|Size|Description
 182F7|48|Palico equipment set 1
 ...|...|...
 18747|48|Palico equipment set 24
-18777|863669|Unknown
+18777|3247|Unknown
+19426|319|Palico 1
+...|...|...
+1DDAB|319|Palico 60
+1DEEA|319|Palico for hire 1
+...|...|...
+1FB93|319|Palico for hire 24
+1FCD2|117|Unknown
+1FD47|32|Feni name
+1FD67|32|Kokoto poogie name
+1FD87|32|Pokke poogie name
+1FDA7|32|Yukumo poogie name
+1FDC7|521015|Unknown
+9F0FE|312366|Start of guild card?
 
 ##Items
 Item lists are bit packed with each item being 18 bits long. The 11 low bits are the item ID and the 7 high bits are the item count.
