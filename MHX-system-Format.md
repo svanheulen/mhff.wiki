@@ -16,7 +16,12 @@ Offset (Hex)|Size|Description
 00020|4|Play time
 00024|4|Funds
 00028|2|Hunter rank?
-0002A|226|Unknown
+0002A|1|Unknown
+0002B|1|Unknown
+0002C|2|Hunter art 1
+0002E|2|Hunter art 2
+00030|2|Hunter art 3
+00032|218|Unknown
 0010C|48|Equipped weapon
 0013C|48|Equipped head
 0016C|48|Equipped chest
@@ -24,15 +29,16 @@ Offset (Hex)|Size|Description
 001CC|48|Equipped waist
 001FC|48|Equipped legs
 0022C|48|Equipped talisman
-0025C|1|Unknown
-0025D|1|Unknown
+0025C|1|Weapon type
+0025D|1|Voice
 0025E|1|Eye color
 0025F|1|Clothing
-00260|1|Unknown
-00261|1|Unknown
+00260|1|Gender
+00261|1|Hunting style
 00262|1|Hairstyle
-00263|1|Unknown
-00264|4|Unknown
+00263|1|Face
+00264|1|Features
+00265|3|Unknown
 00268|4|Chest armor pigment
 0026C|4|Arms armor pigment
 00270|4|Waist armor pigment
@@ -86,7 +92,14 @@ Offset (Hex)|Size|Description
 ...|...|...
 9DCA6|5208|Guild card 100
 9F0FE|5208|Player guild card
-A0556|307158|Unknown
+A0556|305176|Unknown
+EAD6E|60|Shout out 1
+...|...|...
+EB2D2|60|Shout out 24
+EB30E|60|Automatic shout out 1
+...|...|...
+EB4EE|60|Automatic shout out 9
+EB52A|2|Unknown
 
 ##Items
 Item lists are bit packed with each item being 18 bits long. The 11 low bits are the item ID and the 7 high bits are the item count.
