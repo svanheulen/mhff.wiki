@@ -15,7 +15,8 @@ Offset (Hex)|Size|Description
 00000|32|Name
 00020|4|Play time
 00024|4|Funds
-00028|228|Unknown
+00028|2|Hunter rank?
+0002A|226|Unknown
 0010C|48|Equipped weapon
 0013C|48|Equipped head
 0016C|48|Equipped chest
@@ -32,12 +33,12 @@ Offset (Hex)|Size|Description
 00262|1|Hairstyle
 00263|1|Unknown
 00264|4|Unknown
-00268|4|Armor pigment
-0026C|4|Armor pigment
-00270|4|Armor pigment
-00274|4|Armor pigment
-00278|4|Armor pigment
-0027C|4|Armor pigment
+00268|4|Chest armor pigment
+0026C|4|Arms armor pigment
+00270|4|Waist armor pigment
+00274|4|Legs armor pigment
+00278|4|Head armor pigment
+0027C|4|Skin color
 00280|4|Hair color
 00284|4|Features color
 00288|4|Clothing color
@@ -80,8 +81,12 @@ Offset (Hex)|Size|Description
 1FD67|32|Kokoto poogie name
 1FD87|32|Pokke poogie name
 1FDA7|32|Yukumo poogie name
-1FDC7|521015|Unknown
-9F0FE|312366|Start of guild card?
+1FDC7|215|Unknown
+1FE9E|5208|Guild card 1
+...|...|...
+9DCA6|5208|Guild card 100
+9F0FE|5208|Player guild card
+A0556|307158|Unknown
 
 ##Items
 Item lists are bit packed with each item being 18 bits long. The 11 low bits are the item ID and the 7 high bits are the item count.
