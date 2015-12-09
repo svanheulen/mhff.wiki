@@ -75,7 +75,31 @@ Offset (Hex)|Size|Description
 182F7|48|Palico equipment set 1
 ...|...|...
 18747|48|Palico equipment set 24
-18777|3247|Unknown
+18777|27|Unknown
+18792|4|Play time
+18796|3108|Unknown
+193BA|1|Weapon type
+193BB|1|Voice
+193BC|1|Eye color
+193BD|1|Clothing
+193BE|1|Gender
+193BF|1|Hunting style
+193C0|1|Hairstyle
+193C1|1|Face
+193C2|1|Features
+193C3|3|Unknown
+193C6|4|Chest armor pigment
+193CA|4|Arms armor pigment
+193CE|4|Waist armor pigment
+193D2|4|Legs armor pigment
+193D6|4|Head armor pigment
+193DA|4|Skin color
+193DE|4|Hair color
+193E2|4|Features color
+193E6|4|Clothing color
+193EA|3|Unknown
+193ED|32|Name
+1940D|25|Unknown
 19426|319|Palico 1
 ...|...|...
 1DDAB|319|Palico 60
@@ -92,7 +116,13 @@ Offset (Hex)|Size|Description
 ...|...|...
 9DCA6|5208|Guild card 100
 9F0FE|5208|Player guild card
-A0556|305176|Unknown
+A0556|4400|Unknown
+A1686|260400|Unknown
+E0FB6|1800|Unknown
+E16BE|276|Unknown
+E17D2|13800|Unknown
+E4DBA|1800|Unknown
+E54C2|22700|Unknown
 EAD6E|60|Shout out 1
 ...|...|...
 EB2D2|60|Shout out 24
