@@ -15,7 +15,9 @@ Offset (Hex)|Size|Description
 0017|1|Defeats
 0018|5|Unknown
 001D|1|Urgent
-001E|13|Unknown
+001E|2|Unknown
+0020|1|Intruder
+0021|10|Unknown
 002B|1|Main objective type
 002C|2|Main objective target
 002E|1|Main objective count
@@ -71,6 +73,7 @@ Offset (Hex)|Size|Description
 
 ##Quest ID
 If you convert the quest ID to a decimal number it will be in this format `ABCDDEE`
+
 Section|Description
 -------|-----------
 A|DLC (0 = normal, 1 = DLC)
