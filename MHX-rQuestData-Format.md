@@ -5,7 +5,7 @@ Offset (Hex)|Size|Description
 0004|4|Unknown (int, 1)
 0008|4|Unknown (int, 0)
 000C|4|[Quest ID](#quest-id)
-0010|1|Type (0 = hunt, 1 = slay, 2 = capture, 3 = deliver, 4 = hunt-a-thon?, 5 = slay or repel?)
+0010|1|Type (0 = hunt, 1 = slay, 2 = capture, 3 = deliver, 4 = hunt-a-thon, 5 = marathon)
 0011|1|Village (options are 1-11)
 0012|1|Star (special permit add 0x64)
 0013|1|Rank (0 = offline low, 1 = online low, 3 = online high)
@@ -34,8 +34,9 @@ Offset (Hex)|Size|Description
 0053|4|Main objective academy points
 0057|4|Unknown
 005B|4|Subquest academy points
-005F|4|Hunter rank points
-0061|27|Unknown
+005F|4|Main objective HR points
+0063|4|Subquest HR points
+0067|23|Unknown
 007E|21|Boss monster 1
 0093|21|Boss monster 2
 00A8|21|Boss monster 3
@@ -44,7 +45,7 @@ Offset (Hex)|Size|Description
 00E7|4|Unknown
 00EB|4|Unknown
 00EF|4|Unknown
-00F3|9|Unknown
+00F3|9|Unknown (Supply delivery condition?)
 00FC|9|Unknown
 0106|9|Unknown
 010F|32|Unknown
