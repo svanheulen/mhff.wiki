@@ -121,88 +121,61 @@ Offset (Hex)|Size|Description
 014E5|1|Quests completed in Slayground (night)
 014E6|1|Quests completed in Moat Arena (day)
 014E7|1|Quests completed in Moat Arena (night)
-014E8|570|Unknown
+014E8|482|Unknown
+016CA|40|Unlocked hunter arts (bit field, 0 = locked, 1 = unlocked)
+016F2|40|New hunter arts (bit field, 0 = new, 1 = old)
+0171A|8|Unknown
 01722|256|Cleared quests (bit field, 0 = not clear, 1 = clear)
 01822|256|New quests (bit field, 0 = new, 1 = old)
-01922|1948|Unknown
-020BE|4|Unknown
-020C2|16|Available crafted great swords (bit field, 0 = hidden, 1 = available)
-020D2|4|Unknown
-020D6|16|New crafted great swords (bit field, 0 = old, 1 = new)
-020E6|4|Unknown
-020EA|16|Available crafted sword & shields (bit field, 0 = hidden, 1 = available)
-020FA|4|Unknown
-020FE|16|New crafted sword & shields (bit field, 0 = old, 1 = new)
-0210E|4|Unknown
-02112|16|Available crafted hammers (bit field, 0 = hidden, 1 = available)
-02122|4|Unknown
-02126|16|New crafted hammers (bit field, 0 = old, 1 = new)
-02136|4|Unknown
-0213A|16|Available crafted lances (bit field, 0 = hidden, 1 = available)
-0214A|4|Unknown
-0214E|16|New crafted lances (bit field, 0 = old, 1 = new)
-0215E|4|Unknown
-02162|16|Available crafted heavy bowguns (bit field, 0 = hidden, 1 = available)
-02172|4|Unknown
-02176|16|New crafted heavy bowguns (bit field, 0 = old, 1 = new)
+01922|272|Unknown
+01A32|4|Unlocked ingredients (bit field, 0 = locked, 1 = unlocked)
+01A36|4|New ingredients (bit field, 0 = old, 1 = new)
+01A3A|828|Unknown (1cb6 = hunter info?)
+01D76|40|[Shop](#shop) head armor
+01D9E|40|[Shop](#shop) chest armor
+01DC6|40|[Shop](#shop) arm armor
+01DEE|40|[Shop](#shop) waist armor
+01E16|40|[Shop](#shop) leg armor
+01E3E|40|Unknown
+01E66|40|[Shop](#shop) great swords
+01E8E|40|[Shop](#shop) sword & shields
+01EB6|40|[Shop](#shop) hammers
+01EDE|40|[Shop](#shop) lances
+01F06|40|[Shop](#shop) heavy bowguns
+01F2E|40|Unknown
+01F56|40|[Shop](#shop) light bowguns
+01F7E|40|[Shop](#shop) long swords
+01FA6|40|[Shop](#shop) switch axes
+01FCE|40|[Shop](#shop) gun lances
+01FF6|40|[Shop](#shop) bows
+0201E|40|[Shop](#shop) dual blades
+02046|40|[Shop](#shop) hunting horns
+0206E|40|[Shop](#shop) insect glaves
+02096|40|[Shop](#shop) charge blades
+020BE|40|[Shop](#shop) crafted great swords
+020E6|40|[Shop](#shop) crafted sword & shields
+0210E|40|[Shop](#shop) crafted hammers
+02136|40|[Shop](#shop) crafted lances
+0215E|40|[Shop](#shop) crafted heavy bowguns
 02186|40|Unknown
-021AE|4|Unknown
-021B2|16|Available crafted light bowguns (bit field, 0 = hidden, 1 = available)
-021C2|4|Unknown
-021C6|16|New crafted light bowguns (bit field, 0 = old, 1 = new)
-021D6|4|Unknown
-021DA|16|Available crafted long swords (bit field, 0 = hidden, 1 = available)
-021EA|4|Unknown
-021EE|16|New crafted long swords (bit field, 0 = old, 1 = new)
-021FE|4|Unknown
-02202|16|Available crafted switch axes (bit field, 0 = hidden, 1 = available)
-02212|4|Unknown
-02216|16|New crafted switch axes (bit field, 0 = old, 1 = new)
-02226|4|Unknown
-0222A|16|Available crafted gun lances (bit field, 0 = hidden, 1 = available)
-0223A|4|Unknown
-0223E|16|New crafted gun lances (bit field, 0 = old, 1 = new)
-0224E|4|Unknown
-02252|16|Available crafted bows (bit field, 0 = hidden, 1 = available)
-02262|4|Unknown
-02266|16|New crafted bows (bit field, 0 = old, 1 = new)
-02276|4|Unknown
-0227A|16|Available crafted dual blades (bit field, 0 = hidden, 1 = available)
-0228A|4|Unknown
-0228E|16|New crafted dual blades (bit field, 0 = old, 1 = new)
-0229E|4|Unknown
-022A2|16|Available crafted hunting horns (bit field, 0 = hidden, 1 = available)
-022B2|4|Unknown
-022B6|16|New crafted hunting horns (bit field, 0 = old, 1 = new)
-022C6|4|Unknown
-022CA|16|Available crafted insect glaves (bit field, 0 = hidden, 1 = available)
-022DA|4|Unknown
-022DE|16|New crafted insect glaves (bit field, 0 = old, 1 = new)
-022EE|4|Unknown
-022F2|16|Available crafted charge blades (bit field, 0 = hidden, 1 = available)
-02302|4|Unknown
-02306|16|New crafted charge blades (bit field, 0 = old, 1 = new)
-02316|4|Unknown
-0231A|192|Available crafted head armor (bit field, 2 low bits of each nibble, 0 = hidden, 1 = available)
-023DA|4|Unknown
-023DE|192|New crafted head armor (bit field, 2 low bits of each nibble, 0 = old, 1 = new)
-0249E|4|Unknown
-024A2|192|Available crafted chest armor (bit field, 2 low bits of each nibble, 0 = hidden, 1 = available)
-02562|4|Unknown
-02566|192|New crafted chest armor (bit field, 2 low bits of each nibble, 0 = old, 1 = new)
-02626|4|Unknown
-0262A|192|Available crafted arms armor (bit field, 2 low bits of each nibble, 0 = hidden, 1 = available)
-026EA|4|Unknown
-026EE|192|New crafted arms armor (bit field, 2 low bits of each nibble, 0 = old, 1 = new)
-027AE|4|Unknown
-027B2|192|Available crafted waist armor (bit field, 2 low bits of each nibble, 0 = hidden, 1 = available)
-02872|4|Unknown
-02876|192|New crafted waist armor (bit field, 2 low bits of each nibble, 0 = old, 1 = new)
-02936|4|Unknown
-0293A|192|Available crafted legs armor (bit field, 2 low bits of each nibble, 0 = hidden, 1 = available)
-029FA|4|Unknown
-029FE|192|New crafted legs armor (bit field, 2 low bits of each nibble, 0 = old, 1 = new)
-02ABE|7081|Unknown
+021AE|40|[Shop](#shop) crafted light bowguns
+021D6|40|[Shop](#shop) crafted long swords
+021FE|40|[Shop](#shop) crafted switch axes
+02226|40|[Shop](#shop) crafted gun lances
+0224E|40|[Shop](#shop) crafted bows
+02276|40|[Shop](#shop) crafted dual blades
+0229E|40|[Shop](#shop) crafted hunting horns
+022C6|40|[Shop](#shop) crafted insect glaves
+022EE|40|[Shop](#shop) crafted charge blades
+02316|392|[Shop](#crafted-armor-shop) crafted head armor
+0249E|392|[Shop](#crafted-armor-shop) crafted chest armor
+02626|392|[Shop](#crafted-armor-shop) crafted arms armor
+027AE|392|[Shop](#crafted-armor-shop) crafted waist armor
+02936|392|[Shop](#crafted-armor-shop) crafted leg armor
+02ABE|104|[Shop](#palico-shop) palico weapons
+02B26|104|[Shop](#palico-shop) palico head armor
+02B8E|104|[Shop](#palico-shop) palico chest armor
+02BF6|6769|Unknown
 04667|36|Equipment box slot 1
 ...|...|...
 10B32|36|Equipment box slot 1400
@@ -217,7 +190,8 @@ Offset (Hex)|Size|Description
 18747|48|Palico equipment set 24
 18777|27|Unknown
 18792|4|Play time
-18796|3108|Unknown
+18796|4|Unknown
+1879A|3104|Unknown
 193BA|1|Weapon type
 193BB|1|Voice
 193BC|1|Eye color
@@ -251,7 +225,10 @@ Offset (Hex)|Size|Description
 1FD67|32|Kokoto poogie name
 1FD87|32|Pokke poogie name
 1FDA7|32|Yukumo poogie name
-1FDC7|215|Unknown
+1FDC7|165|Unknown
+1FE6C|12|Unlocked meals (bit field, 0 = locked, 1 = unlocked)
+1FE78|12|New meals (bit field, 0 = new, 1 = old)
+1FE84|26|Unknown
 1FE9E|5208|Guild card 1
 ...|...|...
 9DCA6|5208|Guild card 100
@@ -278,4 +255,28 @@ EB52A|2|Unknown
 
 ##Items
 Item lists are bit packed with each item being 18 bits long. The 11 low bits are the item ID and the 7 high bits are the item count.
+
+##Shop
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|4|Unknown
+004|16|Avaiable weapons/armor/items (bit field, 0 = hidden, 1 = available)
+014|4|Unknown
+018|16|New weapons/armor/items (bit field, 0 = old, 1 = new)
+
+##Crafted Armor Shop
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|4|Unknown
+004|192|Available crafted armor (bit field, 2 low bits of each nibble, 0 = hidden, 1 = available)
+0C4|4|Unknown
+0C8|192|New crafted armor (bit field, 2 low bits of each nibble, 0 = old, 1 = new)
+
+##Palico Shop
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|4|Unknown
+004|48|Available palico weapons/armor (bit field, 0 = hidden, 1 = available)
+034|4|Unknown
+038|48|New palico weapons/armor (bit field, 0 = old, 1 = new)
 
