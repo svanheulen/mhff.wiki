@@ -12,39 +12,39 @@ Offset (Hex)|Size|Description
 0012|1|Star (special permit add 0x64)
 0013|1|Rank (0 = offline low, 1 = online low, 3 = online high)
 0014|1|Map (night add 0x64)
-0015|1|Start type?
+0015|1|Start area
 0016|1|Time
 0017|1|Defeats
 0018|1|Ac equip set no?
 0019|1|BGM type?
-001A|1|Entry type 1?
-001B|1|Entry type 2?
+001A|1|Requirement 1
+001B|1|Requirement 2
 001C|1|Entry type combo?
 001D|1|Urgent
 001E|1|Random appear?
 001F|1|Clear random appear?
 0020|1|Intruder
-0021|1|Repulse?
-0022|1|Clear time up?
-0023|1|Return 20 seconds?
+0021|1|Repel
+0022|1|Clear when time up
+0023|1|Return after 20 seconds
 0024|1|No count quest?
 0025|1|Veggie Elder
 0026|1|Transpurrter
 0027|1|Extra quest?
-0028|1|Repulse not kill?
-0029|1|Clear type?
-002A|1|Gekita HP?
-002B|1|Main objective type
-002C|2|Main objective target
-002E|2|Main objective count
-0030|4|Clear parameter 2?
-0034|2|Clear ID 2?
-0036|2|Clear count 2?
+0028|1|Repel not kill
+0029|1|Clear type
+002A|1|Repel HP percent
+002B|1|Main objective type 1
+002C|2|Main objective target ID 1
+002E|2|Main objective count 1
+0030|4|Main objective type 2
+0034|2|Main objective target ID 2
+0036|2|Main objective count 2
 0038|4|Subquest type
-003C|2|Subquest target
+003C|2|Subquest target ID
 003E|2|Subquest count
-0040|1|Hagi level?
-0041|1|Mining level?
+0040|1|Monster carve/drop level
+0041|1|Mining level
 0042|1|Fishing level
 0043|4|Fee
 0047|4|Village points
@@ -58,14 +58,14 @@ Offset (Hex)|Size|Description
 0067|1|Rem add frame 1?
 0068|1|Rem add frame 2?
 0069|1|Rem add lot max?
-006A|1|Supply label ?
-006B|1|Supply type 1?
-006C|4|Supply target 1?
-0070|4|Supply target count 1?
-0074|1|Supply label 2?
-0075|1|Supply type 2?
-0076|4|Supply target 2?
-007A|4|Supply target count 2?
+006A|1|Supply label 1
+006B|1|Supply type 1
+006C|4|Supply target ID 1
+0070|4|Supply target count 1
+0074|1|Supply label 2
+0075|1|Supply type 2
+0076|4|Supply target ID 2
+007A|4|Supply target count 2
 007E|21|[Boss monster](#boss-monster) 1
 0093|21|[Boss monster](#boss-monster) 2
 00A8|21|[Boss monster](#boss-monster) 3
