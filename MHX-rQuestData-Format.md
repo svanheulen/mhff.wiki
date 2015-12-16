@@ -16,7 +16,7 @@ Offset (Hex)|Size|Description
 0016|1|Time
 0017|1|Defeats
 0018|1|Ac equip set no? (not in any quest)
-0019|1|BGM type?
+0019|1|BGM type? (1 in nyanter quests, 2 in training quests, 0 in all other quests)
 001A|1|Requirement 1
 001B|1|Requirement 2
 001C|1|Entry type combo? (not in any quest)
