@@ -15,22 +15,22 @@ Offset (Hex)|Size|Description
 0015|1|Start area
 0016|1|Time
 0017|1|Defeats
-0018|1|Ac equip set no?
+0018|1|Ac equip set no? (not in any quest)
 0019|1|BGM type?
 001A|1|Requirement 1
 001B|1|Requirement 2
-001C|1|Entry type combo?
+001C|1|Entry type combo? (not in any quest)
 001D|1|Urgent
-001E|1|Random appear?
-001F|1|Clear random appear?
+001E|1|Random appear? (not in any quest)
+001F|1|Clear random appear? (not in any quest)
 0020|1|Intruder
 0021|1|Repel
 0022|1|Clear when time up
 0023|1|Return after 20 seconds
-0024|1|No count quest?
+0024|1|No count quest? (gathering and training quests set to 1)
 0025|1|Veggie Elder
 0026|1|Transpurrter
-0027|1|Extra quest?
+0027|1|Permanent urgent
 0028|1|Repel not kill
 0029|1|Clear type
 002A|1|Repel HP percent
@@ -51,21 +51,21 @@ Offset (Hex)|Size|Description
 004B|4|Main objective reward
 004F|4|Subquest reward
 0053|4|Main objective academy points
-0057|4|Failed academy points?
+0057|4|Failed academy points? (not in any quest)
 005B|4|Subquest academy points
 005F|4|Main objective HR points
 0063|4|Subquest HR points
 0067|1|Rem add frame 1?
 0068|1|Rem add frame 2?
 0069|1|Rem add lot max?
-006A|1|Supply label 1
-006B|1|Supply type 1
-006C|4|Supply target ID 1
-0070|4|Supply target count 1
-0074|1|Supply label 2
-0075|1|Supply type 2
-0076|4|Supply target ID 2
-007A|4|Supply target count 2
+006A|1|Supply delivery 1 label
+006B|1|Supply delivery 1 type
+006C|4|Supply delivery 1 target ID
+0070|4|Supply delivery 1 target count
+0074|1|Supply delivery 2 label
+0075|1|Supply delivery 2 type
+0076|4|Supply delivery 2 target ID
+007A|4|Supply delivery 2 target count
 007E|21|[Boss monster](#boss-monster) 1
 0093|21|[Boss monster](#boss-monster) 2
 00A8|21|[Boss monster](#boss-monster) 3
@@ -75,28 +75,28 @@ Offset (Hex)|Size|Description
 00EB|4|Small monster attack
 00EF|4|Small monster other
 00F0|1|No small monsters
-00F4|1|Enemy set type 2?
-00F5|4|Enemy set target ID 2?
-00F9|4|Enemy set target count 2?
-00FD|1|Enemy set type 3?
-00FE|4|Enemy set target ID 3?
-0102|4|Enemy set target count 3?
+00F4|1|Enemy set 2 condition type
+00F5|4|Enemy set 2 condition target ID
+00F9|4|Enemy set 2 condition target count
+00FD|1|Enemy set 3 condition type
+00FE|4|Enemy set 3 condition target ID
+0102|4|Enemy set 3 condition target count
 0106|1|Boss rush type?
-0107|1|Appear type 1?
-0108|4|Appear target type 1?
-010C|4|Appear target count 1?
-0110|1|Appear type 2?
-0111|4|Appear target type 2?
-0115|4|Appear target count 2?
-0119|1|Extra random?
+0107|1|Boss monster 1 condition type
+0108|4|Boss monster 1 condition target ID
+010C|4|Boss monster 1 condition target count
+0110|1|Boss monster 2 condition type
+0111|4|Boss monster 2 condition target ID
+0115|4|Boss monster 2 condition target count
+0119|1|Chance of intruder
 011A|1|Extra start time?
 011B|1|Extra start random?
 011C|1|Extra limit 3?
 011D|1|Extra limit 4?
 011E|1|Extra limit 5?
-011F|1|Extra random 3?
-0120|1|Extra random 4?
-0121|1|Extra random 5?
+011F|1|Chance of boss monster 3 intruding
+0120|1|Chance of boss monster 4 intruding
+0121|1|Chance of boss monster 5 intruding
 0122|1|Dragonator
 0123|1|Arena fence
 0124|1|Arena fence start
@@ -110,7 +110,7 @@ Offset (Hex)|Size|Description
 0131|1|Quest icon 3
 0132|1|Quest icon 4
 0133|1|Quest icon 5
-0134|4|Prog number?
+0134|4|Prog number? (not in any quest)
 0138|68|[File reference](#file-reference) to messages
 017C|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 1
 01C0|68|[File reference](#file-reference) to [boss monster](MHX-rSetEmMain-Format) 2
