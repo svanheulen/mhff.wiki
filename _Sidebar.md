@@ -5,7 +5,7 @@
     * [Archive](MH4U-rArchive-Format)
     * [Quest](MHX-rQuestData-Format)
     * [Boss Monster](MHX-rSetEmMain-Format)
-    * Small Monster
+    * [Small Monster](MHX-rEmSetList-Format)
     * [Supply Box](MHX-rSupplyList-Format)
     * [Reward Box](MHX-rRem-Format)
     * [Model](MH4U-rModel-Format)
