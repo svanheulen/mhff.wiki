@@ -31,7 +31,7 @@ Offset (Hex)|Size|Description
 0025|1|Veggie Elder
 0026|1|Transpurrter
 0027|1|Permanent urgent
-0028|1|Repel not kill
+0028|1|Repel only
 0029|1|Clear type
 002A|1|Repel HP percent
 002B|1|Main objective type 1
