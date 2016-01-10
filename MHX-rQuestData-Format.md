@@ -32,7 +32,7 @@ Offset (Hex)|Size|Description
 0026|1|Transpurrter
 0027|1|Permanent urgent
 0028|1|Repel only
-0029|1|Clear type
+0029|1|Clear type (0 = normal?, 1 = hunt X and Y, 2 = hunt X and deliver paw pass)
 002A|1|Repel HP percent
 002B|1|Main objective type 1
 002C|2|Main objective target ID 1
@@ -59,7 +59,7 @@ Offset (Hex)|Size|Description
 0068|1|Rem add frame 2?
 0069|1|Rem add lot max?
 006A|1|Supply delivery 1 label
-006B|1|Supply delivery 1 type
+006B|1|Supply delivery 1 type (0 = none, 1 = timed, 2 = hunt, 3 = deliver, 4 = subquest)
 006C|4|Supply delivery 1 target ID
 0070|4|Supply delivery 1 target count
 0074|1|Supply delivery 2 label
@@ -81,7 +81,7 @@ Offset (Hex)|Size|Description
 00FD|1|Enemy set 3 condition type
 00FE|4|Enemy set 3 condition target ID
 0102|4|Enemy set 3 condition target count
-0106|1|Boss rush type?
+0106|1|Boss rush type? (0 = normal, 2 = ???, 4 = ???, 5 = ???, 7 = ???, 8 = ???)
 0107|1|Boss monster 1 condition type
 0108|4|Boss monster 1 condition target ID
 010C|4|Boss monster 1 condition target count
