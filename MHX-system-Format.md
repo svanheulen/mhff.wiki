@@ -7,7 +7,7 @@ Offset (Hex)|Size|Description
 00006|1|Third character slot (0 = unused, 1 = used)
 00007|1|Last loaded character slot
 00008|4|Offset to unknown
-0000C|4|Offset to DLC
+0000C|4|Offset to [DLC](#dlc)
 00010|4|Offset to first [character](#character)
 00014|4|Offset to second [character](#character)
 00018|4|Offset to third [character](#character)
@@ -279,4 +279,19 @@ Offset (Hex)|Size|Description
 004|48|Available palico weapons/armor (bit field, 0 = hidden, 1 = available)
 034|4|Unknown
 038|48|New palico weapons/armor (bit field, 0 = old, 1 = new)
+
+##DLC
+Offset (Hex)|Size|Description
+------------|----|-----------
+00000|17876|Unknown
+045D4|5120|Event quest 1
+...|...|...
+97DD4|5120|Event quest 120
+991D4|5120|Challange quest 1
+...|...|...
+B21D4|5120|Challange quest 20
+B35D4|2048|Challange quest 1 presets
+...|...|...
+BCDD4|2048|Challange quest 20 presets
+BD5D4|2|Unknown
 
