@@ -130,7 +130,7 @@ Offset (Hex)|Size|Description
 01922|272|Unknown
 01A32|4|Unlocked ingredients (bit field, 0 = locked, 1 = unlocked)
 01A36|4|New ingredients (bit field, 0 = old, 1 = new)
-01A3A|828|Unknown (1cb6 = hunter info?)
+01A3A|828|Unknown (1cb6 = hunter info?, 1cde = item packs?)
 01D76|40|[Shop](#shop) head armor
 01D9E|40|[Shop](#shop) chest armor
 01DC6|40|[Shop](#shop) arm armor
@@ -283,7 +283,12 @@ Offset (Hex)|Size|Description
 ##DLC
 Offset (Hex)|Size|Description
 ------------|----|-----------
-00000|17876|Unknown
+00000|76|Unknown
+0004C|104|Item pack 1
+000B4|5600|Unknown (more item packs)
+01694|252|Palico 1
+...|...|...
+044D8|252|Palico 48
 045D4|5120|Event quest 1
 ...|...|...
 97DD4|5120|Event quest 120
