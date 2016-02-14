@@ -305,6 +305,7 @@ BD5D4|2|Unknown
 | Offset | Size | Description          |
 |--------|------|----------------------|
 | 0x00   | 32   | Name                 |
+| 0x20   | 4    | XP                   |
 | 0x24   | 1    | Level                |
 | 0x25   | 1    | Forte                |
 | 0x26   | 1    | Enthusiasm           |
