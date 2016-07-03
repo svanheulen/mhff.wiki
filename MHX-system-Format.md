@@ -283,7 +283,10 @@ Offset (Hex)|Size|Description
 ##DLC
 Offset (Hex)|Size|Description
 ------------|----|-----------
-00000|76|Unknown
+00000|52|Unknown
+00034|4|Challenge quest bitfield
+00038|16|Event quest bitfield
+00048|4|Unknown
 0004C|104|Item pack 1
 000B4|5600|Unknown (more item packs)
 01694|252|Palico 1
