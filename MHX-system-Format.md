@@ -214,9 +214,9 @@ Offset (Hex)|Size|Description
 193EA|3|Unknown
 193ED|32|Name
 1940D|25|Unknown
-19426|319|Palico 1
+19426|319|[Palico](#palico) 1
 ...|...|...
-1DDAB|319|Palico 60
+1DDAB|319|[Palico](#palico) 60
 1DEEA|319|Palico for hire 1
 ...|...|...
 1FB93|319|Palico for hire 24
@@ -303,3 +303,23 @@ B35D4|2048|Challange quest 1 presets
 BCDD4|2048|Challange quest 20 presets
 BD5D4|2|Unknown
 
+##Palico
+
+| Offset | Size | Description          |
+|--------|------|----------------------|
+| 0x00   | 32   | Name                 |
+| 0x20   | 4    | XP                   |
+| 0x24   | 1    | Level                |
+| 0x25   | 1    | Forte                |
+| 0x26   | 1    | Enthusiasm           |
+| 0x27   | 1    | Target               |
+| 0x28   | 8    | Equipped Action 1-8  |
+| 0x30   | 8    | Equipped Skill 1-8   |
+| 0x38   | 16   | Learned Action 1-16  |
+| 0x48   | 16   | Learned Skill 1-16   |
+| 0x54   | 2    | Learned Action "RNG" |
+| 0x56   | 2    | Learned Skill "RNG"  |
+| 0x60   | 60   | Greeting             |
+| 0x9C   | 32   | Name Giver           |
+| 0xBC   | 32   | Previous Master      |
+| 0x11A  | 4    | RGBA value           |
