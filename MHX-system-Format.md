@@ -316,7 +316,7 @@ BD5D4|2|Unknown
 | 0x28   | 8    | Equipped Action 1-8  |
 | 0x30   | 8    | Equipped Skill 1-8   |
 | 0x38   | 16   | Learned Action 1-16  |
-| 0x48   | 16   | Learned Skill 1-16   |
+| 0x48   | 12   | Learned Skill 1-12   |
 | 0x54   | 2    | Learned Action "RNG" |
 | 0x56   | 2    | Learned Skill "RNG"  |
 | 0x60   | 60   | Greeting             |
