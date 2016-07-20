@@ -319,7 +319,10 @@ BD5D4|2|Unknown
 | 0x48   | 12   | Learned Skill 1-12   |
 | 0x54   | 2    | Learned Action "RNG" |
 | 0x56   | 2    | Learned Skill "RNG"  |
+| 0x58   | 8    | Unknown              |
 | 0x60   | 60   | Greeting             |
 | 0x9C   | 32   | Name Giver           |
 | 0xBC   | 32   | Previous Master      |
+| 0xDC   | 62   | Unknown              |
 | 0x11A  | 4    | RGBA value           |
+| 0x11E  | 33   | Unknown              |
