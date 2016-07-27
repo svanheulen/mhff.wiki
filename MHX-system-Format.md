@@ -324,5 +324,8 @@ BD5D4|2|Unknown
 | 0x9C   | 32   | Name Giver           |
 | 0xBC   | 32   | Previous Master      |
 | 0xDC   | 62   | Unknown              |
-| 0x11A  | 4    | RGBA value           |
-| 0x11E  | 33   | Unknown              |
+| 0x11A  | 4    | Coat RGBA value      |
+| 0x11E  | 4    | Right Eye RGBA Value |
+| 0x122  | 4    | Left Eye RGBA Value  |
+| 0x126  | 4    | Vest/Apron RGBA Value|
+| 0x11E  | 21   | Unknown              |
