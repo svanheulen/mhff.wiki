@@ -225,7 +225,11 @@ Offset (Hex)|Size|Description
 1FD67|32|Kokoto poogie name
 1FD87|32|Pokke poogie name
 1FDA7|32|Yukumo poogie name
-1FDC7|165|Unknown
+1FDC7|1|Feni Costume ID
+1FDC8|1|Kokoto Poogie Costume ID
+1FDC9|1|Pokke Poogie Costume ID
+1FDCA|1|Yukumo Poogie Costume ID
+1FDCB|161|Unknown
 1FE6C|12|Unlocked meals (bit field, 0 = locked, 1 = unlocked)
 1FE78|12|New meals (bit field, 0 = new, 1 = old)
 1FE84|26|Unknown
