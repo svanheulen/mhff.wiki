@@ -296,9 +296,9 @@ Offset (Hex)|Size|Description
 01694|252|Palico 1
 ...|...|...
 044D8|252|Palico 48
-045D4|5120|Event quest 1
+045D4|7168|Event quest 1
 ...|...|...
-97DD4|5120|Event quest 120
+97DD4|7168|Event quest 85
 991D4|5120|Challange quest 1
 ...|...|...
 B21D4|5120|Challange quest 20
