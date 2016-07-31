@@ -249,13 +249,13 @@ E956E|438|Hunter for hire 1
 ...|...|...
 EA9F6|438|Hunter for hire 13
 EABAC|450|Unknown
-EAD6E|60|Shout out 1
+EAD6E|104|Shout out 1
 ...|...|...
-EB2D2|60|Shout out 24
-EB30E|60|Automatic shout out 1
+EB6C6|104|Shout out 24
+EB72E|60|Automatic shout out 1
 ...|...|...
-EB4EE|60|Automatic shout out 9
-EB52A|2|Unknown
+EBA6E|60|Automatic shout out 9
+EBAD6|2|Unknown
 
 ##Items
 Item lists are bit packed with each item being 18 bits long. The 11 low bits are the item ID and the 7 high bits are the item count.
