@@ -179,9 +179,9 @@ Offset (Hex)|Size|Description
 04667|36|[Equipment](MHX-Equipment-Structure) box slot 1
 ...|...|...
 10B32|36|[Equipment](MHX-Equipment-Structure) box slot 1400
-10B47|36|Palico equipment box slot 1
+10B47|36|[Palico equipment](MHX-Equipment-Structure) box slot 1
 ...|...|...
-16D93|36|Palico equipment box slot 700
+16D93|36|[Palico equipment](MHX-Equipment-Structure) box slot 700
 16DB7|136|Equipment set 1
 ...|...|...
 1826F|136|Equipment set 40
