@@ -10,20 +10,7 @@ Offset (Hex)|Size|Description
 000A|2 |Decoration 3
 000C|24|Unknown
 
-##Armor
-Offset (Hex)|Size|Description
-------------|----|-----------
-0000|1 |Equipment Type
-0001|2 |Equipment ID
-0003|1 |Equipment Level
-0004|2 |Unknown
-0006|2 |Decoration 1
-0008|2 |Decoration 2
-000A|2 |Decoration 3
-000C|24|Unknown
-
 ##Insect Glaive
-##Talismans
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1 |Equipment Type
@@ -54,6 +41,18 @@ Offset (Hex)|Size|Description
 001F|1 |Ice EXP
 0020|1 |Dragon EXP
 0021|3 |Unknown
+
+##Armor
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|1 |Equipment Type
+0001|2 |Equipment ID
+0003|1 |Equipment Level
+0004|2 |Unknown
+0006|2 |Decoration 1
+0008|2 |Decoration 2
+000A|2 |Decoration 3
+000C|24|Unknown
 
 ##Talismans
 Offset (Hex)|Size|Description
