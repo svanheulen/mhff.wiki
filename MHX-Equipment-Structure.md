@@ -33,7 +33,8 @@ Offset (Hex)|Size|Description
 0006|2 |Decoration 1
 0008|2 |Decoration 2
 000A|2 |Decoration 3
-000C|2 |Kinsect Type
+000C|1 |Kinsect Type
+000D|1 |Kinsect Level
 000E|1 |Power Level
 000F|1 |Weight Level
 0010|1 |Speed Level
