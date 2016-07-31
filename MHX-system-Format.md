@@ -296,10 +296,10 @@ Offset (Hex)|Size|Description
 01694|252|Palico 1
 ...|...|...
 044D8|252|Palico 48
-045D4|7168|Event quest 1
+045D4|5120|Event quest 1
 ...|...|...
-97DD4|7168|Event quest 85
-991D4|5120|Challange quest 1
+991D4|5120|Event quest 120
+9A5D4|5120|Challange quest 1
 ...|...|...
 B21D4|5120|Challange quest 20
 B35D4|2048|Challange quest 1 presets
@@ -308,28 +308,28 @@ BCDD4|2048|Challange quest 20 presets
 BD5D4|2|Unknown
 
 ##Palico
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|32|Name
+020|4|XP
+024|1|Level
+025|1|Forte
+026|1|Enthusiasm
+027|1|Target
+028|8|Equipped Action 1-8
+030|8|Equipped Skill 1-8
+038|16|Learned Action 1-16
+048|12|Learned Skill 1-12
+054|2|Learned Action "RNG"
+056|2|Learned Skill "RNG"
+058|8|Unknown
+060|60|Greeting
+09C|32|Name Giver
+0BC|32|Previous Master
+0DC|62|Unknown
+11A|4|Coat RGBA value
+11E|4|Right Eye RGBA Value
+122|4|Left Eye RGBA Value
+126|4|Vest/Apron RGBA Value
+11E|21|Unknown
 
-| Offset | Size | Description          |
-|--------|------|----------------------|
-| 0x00   | 32   | Name                 |
-| 0x20   | 4    | XP                   |
-| 0x24   | 1    | Level                |
-| 0x25   | 1    | Forte                |
-| 0x26   | 1    | Enthusiasm           |
-| 0x27   | 1    | Target               |
-| 0x28   | 8    | Equipped Action 1-8  |
-| 0x30   | 8    | Equipped Skill 1-8   |
-| 0x38   | 16   | Learned Action 1-16  |
-| 0x48   | 12   | Learned Skill 1-12   |
-| 0x54   | 2    | Learned Action "RNG" |
-| 0x56   | 2    | Learned Skill "RNG"  |
-| 0x58   | 8    | Unknown              |
-| 0x60   | 60   | Greeting             |
-| 0x9C   | 32   | Name Giver           |
-| 0xBC   | 32   | Previous Master      |
-| 0xDC   | 62   | Unknown              |
-| 0x11A  | 4    | Coat RGBA value      |
-| 0x11E  | 4    | Right Eye RGBA Value |
-| 0x122  | 4    | Left Eye RGBA Value  |
-| 0x126  | 4    | Vest/Apron RGBA Value|
-| 0x11E  | 21   | Unknown              |

@@ -1,3 +1,6 @@
+* Monster Hunter Generations
+  * Extra Data
+    * [system](MHGen-system-Format)
 * Monster Hunter X
   * Extra Data
     * [system](MHX-system-Format)
