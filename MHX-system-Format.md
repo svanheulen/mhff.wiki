@@ -25,13 +25,13 @@ Offset (Hex)|Size|Description
 0002E|2|Hunter art 2
 00030|2|Hunter art 3
 00032|218|Unknown
-0010C|48|Equipped weapon
-0013C|48|Equipped head
-0016C|48|Equipped chest
-0019C|48|Equipped arms
-001CC|48|Equipped waist
-001FC|48|Equipped legs
-0022C|48|Equipped talisman
+0010C|48|Equipped [weapon](MHX-Equipment-Structure#weapons)
+0013C|48|Equipped head [armor](MHX-Equipment-Structure#armor)
+0016C|48|Equipped chest [armor](MHX-Equipment-Structure#armor)
+0019C|48|Equipped arms [armor](MHX-Equipment-Structure#armor)
+001CC|48|Equipped waist [armor](MHX-Equipment-Structure#armor)
+001FC|48|Equipped legs [armor](MHX-Equipment-Structure#armor)
+0022C|48|Equipped [talisman](MHX-Equipment-Structure#talismans)
 0025C|1|Weapon type
 0025D|1|Voice
 0025E|1|Eye color
@@ -176,9 +176,9 @@ Offset (Hex)|Size|Description
 02B26|104|[Shop](#palico-shop) palico head armor
 02B8E|104|[Shop](#palico-shop) palico chest armor
 02BF6|6769|Unknown
-04667|36|Equipment box slot 1
+04667|36|[Equipment](MHX-Equipment-Structure) box slot 1
 ...|...|...
-10B32|36|Equipment box slot 1400
+10B32|36|[Equipment](MHX-Equipment-Structure) box slot 1400
 10B47|36|Palico equipment box slot 1
 ...|...|...
 16D93|36|Palico equipment box slot 700
