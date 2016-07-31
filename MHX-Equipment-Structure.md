@@ -42,3 +42,9 @@ Offset (Hex)|Size|Description
 0014|10|Unknown
 
 
+##Palico Equipment
+Offset (Hex)|Size|Description
+------------|----|-----------
+0000|1 |Equipment Type
+0001|2 |Equipment ID
+0003|33|Unknown
