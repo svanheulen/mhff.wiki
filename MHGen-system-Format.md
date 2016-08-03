@@ -331,5 +331,5 @@ Offset (Hex)|Size|Description
 11E|4|Right Eye RGBA Value
 122|4|Left Eye RGBA Value
 126|4|Vest/Apron RGBA Value
-11E|21|Unknown
+12A|21|Unknown
 
