@@ -233,10 +233,10 @@ Offset (Hex)|Size|Description
 1FE6C|12|Unlocked meals (bit field, 0 = locked, 1 = unlocked)
 1FE78|12|New meals (bit field, 0 = new, 1 = old)
 1FE84|26|Unknown
-1FE9E|5208|[Guild card](MHX-Equipment-Structure) 1
+1FE9E|5208|[Guild card](MHGen-Guild-Card-Structure) 1
 ...|...|...
-9DCA6|5208|[Guild card](MHX-Equipment-Structure) 100
-9F0FE|5208|[Player guild](MHX-Equipment-Structure) card
+9DCA6|5208|[Guild card](MHGen-Guild-Card-Structure) 100
+9F0FE|5208|[Player guild](MHGen-Guild-Card-Structure) card
 A0556|4400|Unknown
 A1686|260400|Unknown
 E0FB6|1800|Unknown
