@@ -11,5 +11,5 @@ Offset (Hex)|Size|Description
 07E6|166|Unknown
 088C|4|Play Time
 0890|1616|Unknown
-0EDF|561|Monster Hunts
-1115|343|Unknown
+0EE0|552|Monster Hunts
+1108|848|Unknown
