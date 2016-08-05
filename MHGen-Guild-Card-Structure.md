@@ -10,6 +10,6 @@ Offset (Hex)|Size|Description
 07E4|2|Total Street Pass tags
 07E6|166|Unknown
 088C|4|Play Time
-0890|1620|Unknown
-0EE4|561|Monster Hunts
+0890|1616|Unknown
+0EDF|561|Monster Hunts
 1115|343|Unknown
