@@ -1,6 +1,7 @@
 * Monster Hunter Generations
   * Extra Data
     * [system](MHGen-system-Format)
+    * [Guild Card](MHGen-Guild-Card-Structure)
 * Monster Hunter X
   * Extra Data
     * [system](MHX-system-Format)
