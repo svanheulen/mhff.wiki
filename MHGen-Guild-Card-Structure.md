@@ -1,7 +1,11 @@
-##Weapons
+##Guild Card
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|2010|Unknown
+0000|360|Unknown (UTF-16 Name @0000)
+0168|548|[Prowler](#Palico)
+038C|548|First [Palico](#Palico)
+05B0|548|Second [Palico](#Palico)
+07D4|6|Unknown
 07DA|2|Total completed Village quests
 07DC|2|Total completed Low Hub quests
 07DE|2|Total completed High Hubs quests
@@ -17,3 +21,33 @@ Offset (Hex)|Size|Description
 0890|1616|Unknown
 0EE0|552|Monster Hunts (69 Monsters, 8 bytes each)
 1108|848|Unknown
+
+##Palico
+Offset (Hex)|Size|Description
+------------|----|-----------
+000|36|Unknown (UTF-16 Name @000)
+024|4|Coat RGBA value
+028|4|Right Eye RGBA Value
+02C|4|Left Eye RGBA Value
+030|4|Vest/Apron RGBA Value
+034|4|RGBA Values? (00 00 00 FF)
+038|4|RGBA Values? (00 00 00 FF)
+03C|4|RGBA Values? (00 00 00 FF)
+040|4|RGBA Values? (00 00 00 FF)
+044|4|RGBA Values? (00 00 00 FF)
+048|4|Experience
+04C|1|Level
+04D|1|Forte
+04E|1|Enthusiasm
+04F|1|Target
+050|8|Equipped Action 1-8
+058|8|Equipped Skill 1-8
+060|16|Learned Action 1-16
+070|12|Learned Skill 1-12
+07C|2|Learned Action "RNG"
+07E|2|Learned Skill "RNG"
+080|8|Unknown
+088|60|Greeting
+0C4|32|Name Giver
+0E4|32|Previous Master
+104|288|Unknown
