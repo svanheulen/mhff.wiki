@@ -13,9 +13,9 @@ Offset (Hex)|Size|Description
 07E2|2|Total completed Arena quests
 07E4|2|Total Street Pass tags
 07E6|74|Unknown
-0830|30|Village Weapons Usage
-084E|30|Hub Weapon Usage
-086C|30|Arena Weapon Usage
+0830|30|Village Weapons Usage (15 Weapons, 2 bytes each)
+084E|30|Hub Weapon Usage (15 Weapons, 2 bytes each)
+086C|30|Arena Weapon Usage (15 Weapons, 2 bytes each)
 0889|3|Unknown
 088C|4|Play Time
 0890|1616|Unknown
