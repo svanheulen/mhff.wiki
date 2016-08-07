@@ -175,7 +175,15 @@ Offset (Hex)|Size|Description
 02ABE|104|[Shop](#palico-shop) palico weapons
 02B26|104|[Shop](#palico-shop) palico head armor
 02B8E|104|[Shop](#palico-shop) palico chest armor
-02BF6|6769|Unknown
+02BF6|5873|Unknown
+042E7|2|Monster Kills 1
+...|...|...
+04373|2|Monster Kills 71
+04375|84|Unknown
+043C7|2|Monster Captures 1
+...|...|...
+044A7|2|Monster Captures 71
+044A9|446|Unknown
 04667|36|[Equipment](MHX-Equipment-Structure) box slot 1
 ...|...|...
 10B32|36|[Equipment](MHX-Equipment-Structure) box slot 1400
