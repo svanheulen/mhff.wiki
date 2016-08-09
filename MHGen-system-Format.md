@@ -334,7 +334,15 @@ Offset (Hex)|Size|Description
 060|60|Greeting
 09C|32|Name Giver
 0BC|32|Previous Master
-0DC|62|Unknown
+0DC|51|Unknown
+10F|1|Voice
+110|1|Eye
+111|1|Clothing
+112|2|Unknown
+114|1|Coat
+115|1|Ears
+116|1|Tails
+117|3|Unknown
 11A|4|Coat RGBA value
 11E|4|Right Eye RGBA Value
 122|4|Left Eye RGBA Value
