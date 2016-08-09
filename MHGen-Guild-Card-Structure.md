@@ -1,7 +1,17 @@
 ##Guild Card
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|360|Unknown (UTF-16 Name @0000)
+0000|36|Unknown (UTF-16 Name @0000)
+0024|4|Chest armor pigment
+0028|4|Arms armor pigment
+002C|4|Waist armor pigment
+0030|4|Legs armor pigment
+0034|4|Head armor pigment
+0038|4|Skin color
+003C|4|Hair color
+0040|4|Features color
+0044|4|Clothing color
+0048|288|Unknown
 0168|548|[Prowler](#Palico)
 038C|548|First [Palico](#Palico)
 05B0|548|Second [Palico](#Palico)
