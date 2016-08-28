@@ -28,7 +28,7 @@ Offset (Hex)|Size|Description
 086C|30|Arena Weapon Usage (15 Weapons, 2 bytes each)
 0889|3|Unknown
 088C|4|Play Time
-0890|1616|Unknown
+0890|1616|Hunting Log
 0EE0|552|Monster Hunts (69 Monsters, 8 bytes each)
 1108|848|Unknown
 
