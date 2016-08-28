@@ -30,7 +30,8 @@ Offset (Hex)|Size|Description
 088C|4|Play Time
 0890|1616|Hunting Log
 0EE0|552|Monster Hunts (69 Monsters, 8 bytes each)
-1108|848|Unknown
+1108|200|Arena Quest best time data (4 bytes per entry, 5 entries per quest, 10 quests)
+11d0|648|Unknown
 
 ##Palico
 Offset (Hex)|Size|Description
