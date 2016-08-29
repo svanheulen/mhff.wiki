@@ -22,11 +22,12 @@ Offset (Hex)|Size|Description
 07E0|2|Total completed Special Permits quests
 07E2|2|Total completed Arena quests
 07E4|2|Total Street Pass tags
-07E6|74|Unknown
+07E6|66|Unknown
+0828|8|Guild Card ID
 0830|30|Village Weapons Usage (15 Weapons, 2 bytes each)
 084E|30|Hub Weapon Usage (15 Weapons, 2 bytes each)
 086C|30|Arena Weapon Usage (15 Weapons, 2 bytes each)
-0889|3|Unknown
+088A|2|Unknown
 088C|4|Play Time
 0890|1616|Hunting Log
 0EE0|552|Monster Hunts (69 Monsters, 8 bytes each)
