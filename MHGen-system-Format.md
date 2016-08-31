@@ -183,13 +183,13 @@ Offset (Hex)|Size|Description
 043C7|2|Monster Captures 1
 ...|...|...
 04453|2|Monster Captures 71 
-04454|52|Unknown
-044a6|2|Monster small Crown 1
-044a8|2|Monster large crown 1
+04455|52|Unknown
+044a7|2|Monster small Crown 1
+044a9|2|Monster large crown 1
 ...|...|...(alternating small crown and large crown values every 2 bytes)
-044be|2|Monster small Crown 71
-044c0|2|Monster large crown 71
-044c2|421|Unknown
+044bf|2|Monster small Crown 71
+044c1|2|Monster large crown 71
+044c3|420|Unknown
 04667|36|[Equipment](MHX-Equipment-Structure) box slot 1
 ...|...|...
 10B32|36|[Equipment](MHX-Equipment-Structure) box slot 1400
