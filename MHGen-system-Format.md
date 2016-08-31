@@ -186,7 +186,7 @@ Offset (Hex)|Size|Description
 04454|52|Unknown
 044a6|2|Monster small Crown 1
 044a8|2|Monster large crown 1
-...|...|...
+...|...|...(alternating small crown and large crown values every 2 bytes)
 044be|2|Monster small Crown 71
 044c0|2|Monster large crown 71
 044c2|421|Unknown
