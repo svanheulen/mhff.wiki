@@ -362,6 +362,6 @@ Offset (Hex)|Size|Description
 11E|4|Right Eye RGBA Value
 122|4|Left Eye RGBA Value
 126|4|Vest/Apron RGBA Value
-12A|20|Unused color values (RGBA - always 00 00 00 FF)
+12A|20|Unused color values (RGBA - always sets of 00 00 00 FF)
 13E|1|Unknown
 
