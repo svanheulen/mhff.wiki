@@ -348,7 +348,7 @@ Offset (Hex)|Size|Description
 100|2|Equipped Weapon
 101|2|Equipped Head Armor
 102|2|Equipped Body Armor
-104|8|Unused equipment slots (arms, waist, legs, charm on Hunter - always FF FF)
+104|8|Unused equipment slots (arms, waist, legs, charm on Hunter - always pairs of FF FF)
 10E|1|Unknown
 10F|1|Voice
 110|1|Eye
