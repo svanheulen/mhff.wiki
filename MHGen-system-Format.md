@@ -343,7 +343,7 @@ Offset (Hex)|Size|Description
 09C|32|Name Giver
 0BC|32|Previous Master
 0DC|4|Unknown
-0E0|4|Active status
+0E0|4|Hired/Active/Training/etc. status info
 0E4|28|Unknown
 100|2|Equipped Weapon
 101|2|Equipped Head Armor
