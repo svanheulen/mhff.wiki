@@ -336,11 +336,20 @@ Offset (Hex)|Size|Description
 048|12|Learned Skill 1-12
 054|2|Learned Action "RNG"
 056|2|Learned Skill "RNG"
-058|8|Unknown
+058|4|Original owner's ID (first half of Guild Card ID)
+05c|3|Forte-specific ID (has no effect on legality)
+05f|1|Palico ID (When calculated in respect to 058-05b denotes a unique palico for streetpass/online sending purposes)
 060|60|Greeting
 09C|32|Name Giver
 0BC|32|Previous Master
-0DC|51|Unknown
+0DC|4|Unknown
+0E0|4|Active status
+0E4|28|Unknown
+100|2|Equipped Weapon
+101|2|Equipped Head Armor
+102|2|Equipped Body Armor
+104|8|Unused equipment slots (arms, waist, legs, charm on Hunter - always FF FF)
+10E|1|Unknown
 10F|1|Voice
 110|1|Eye
 111|1|Clothing
@@ -353,5 +362,6 @@ Offset (Hex)|Size|Description
 11E|4|Right Eye RGBA Value
 122|4|Left Eye RGBA Value
 126|4|Vest/Apron RGBA Value
-12A|21|Unknown
+12A|20|Unused color values (RGBA - always 00 00 00 FF)
+13E|1|Unknown
 
