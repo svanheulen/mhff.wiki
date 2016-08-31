@@ -11,6 +11,8 @@ Offset (Hex)|Size|Description
 00010|4|Offset to first [character](#character)
 00014|4|Offset to second [character](#character)
 00018|4|Offset to third [character](#character)
+0001C|14|Unknown
+0002A|15949|DLC/gift [Palico](#palico) data (for 'Hire a special palico' list)
 
 ##Character
 Offset (Hex)|Size|Description
