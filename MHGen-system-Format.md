@@ -186,12 +186,12 @@ Offset (Hex)|Size|Description
 ...|...|...
 04453|2|Monster Captures 71 
 04455|52|Unknown
-044a7|2|Monster small Crown 1
-044a9|2|Monster large crown 1
-...|...|...(alternating small crown and large crown values every 2 bytes)
-044bf|2|Monster small Crown 71
-044c1|2|Monster large crown 71
-044c3|420|Unknown
+044A7|2|Monster small Crown 1
+044A9|2|Monster large crown 1
+...|...|... (alternating small crown and large crown values every 2 bytes)
+044BF|2|Monster small Crown 71
+044C1|2|Monster large crown 71
+044C3|420|Unknown
 04667|36|[Equipment](MHX-Equipment-Structure) box slot 1
 ...|...|...
 10B32|36|[Equipment](MHX-Equipment-Structure) box slot 1400
@@ -315,12 +315,12 @@ Offset (Hex)|Size|Description
 0045D4|7168|Event quest 1
 ...|...|...
 0D49D4|7168|Event quest 120
-0D65D4|7168|Challange quest 1
+0D65D4|7168|Challenge quest 1
 ...|...|...
-0F79D4|7168|Challange quest 20
-0F95D4|2048|Challange quest 1 presets
+0F79D4|7168|Challenge quest 20
+0F95D4|2048|Challenge quest 1 presets
 ...|...|...
-102DD4|2048|Challange quest 20 presets
+102DD4|2048|Challenge quest 20 presets
 1035D4|1|Unknown
 
 ##Palico
@@ -339,8 +339,8 @@ Offset (Hex)|Size|Description
 054|2|Learned Action "RNG"
 056|2|Learned Skill "RNG"
 058|4|Original owner's ID (first half of Guild Card ID)
-05c|3|Forte-specific ID (has no effect on legality)
-05f|1|Palico ID (When calculated in respect to 058-05b denotes a unique palico for streetpass/online sending purposes)
+05C|3|Forte-specific ID (has no effect on legality)
+05F|1|Palico ID (When calculated in respect to 058-05b denotes a unique palico for streetpass/online sending purposes)
 060|60|Greeting
 09C|32|Name Giver
 0BC|32|Previous Master
@@ -348,9 +348,9 @@ Offset (Hex)|Size|Description
 0E0|4|Hired/Active/Training/etc. status info
 0E4|28|Unknown
 100|2|Equipped Weapon
-101|2|Equipped Head Armor
-102|2|Equipped Body Armor
-104|8|Unused equipment slots (arms, waist, legs, charm on Hunter - always pairs of FF FF)
+102|2|Equipped Head Armor
+104|2|Equipped Body Armor
+106|8|Unused equipment slots (arms, waist, legs, charm on Hunter - always pairs of FF FF)
 10E|1|Unknown
 10F|1|Voice
 110|1|Eye
