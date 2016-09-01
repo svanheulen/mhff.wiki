@@ -132,7 +132,9 @@ Offset (Hex)|Size|Description
 01922|272|Unknown
 01A32|4|Unlocked ingredients (bit field, 0 = locked, 1 = unlocked)
 01A36|4|New ingredients (bit field, 0 = old, 1 = new)
-01A3A|828|Unknown (1cb6 = hunter info?, 1cde = item packs?)
+01A3A|336|Unknown
+01B8A|13|Awards (inverted byte order [?]. Only the second 4 bits of 1b96 are used [corresponds to the first 4 awards])
+01B97|479|Unknown (1cb6 = hunter info?, 1cde = item packs?)
 01D76|40|[Shop](#shop) head armor
 01D9E|40|[Shop](#shop) chest armor
 01DC6|40|[Shop](#shop) arm armor
