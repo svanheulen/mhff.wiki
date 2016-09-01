@@ -42,11 +42,7 @@ Offset (Hex)|Size|Description
 028|4|Right Eye RGBA Value
 02C|4|Left Eye RGBA Value
 030|4|Vest/Apron RGBA Value
-034|4|RGBA Values? (00 00 00 FF)
-038|4|RGBA Values? (00 00 00 FF)
-03C|4|RGBA Values? (00 00 00 FF)
-040|4|RGBA Values? (00 00 00 FF)
-044|4|RGBA Values? (00 00 00 FF)
+034|20|Unused color values (RGBA - always sets of 00 00 00 FF)
 048|4|Experience
 04C|1|Level
 04D|1|Forte
@@ -58,7 +54,9 @@ Offset (Hex)|Size|Description
 070|12|Learned Skill 1-12
 07C|2|Learned Action "RNG"
 07E|2|Learned Skill "RNG"
-080|8|Unknown
+080|4|Original owner's ID (first half of Guild Card ID)
+084|3|Forte-specific ID (has no effect on legality)
+087|1|Palico ID (seems to be always 0)
 088|60|Greeting
 0C4|32|Name Giver
 0E4|32|Previous Master
