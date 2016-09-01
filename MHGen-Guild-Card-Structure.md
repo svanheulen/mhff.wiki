@@ -29,7 +29,9 @@ Offset (Hex)|Size|Description
 086C|30|Arena Weapon Usage (15 Weapons, 2 bytes each)
 088A|2|Unknown
 088C|4|Play Time
-0890|1616|Hunting Log
+0890|160|[Hunting Log](#Hunting Log) 1
+...|...|...
+0E30|160|[Hunting Log](#Hunting Log) 10
 0EE0|552|Monster Hunts (69 Monsters, 8 bytes each)
 1108|200|Arena Quest best time data (4 bytes per entry, 5 entries per quest, 10 quests)
 11d0|648|Unknown
@@ -61,3 +63,22 @@ Offset (Hex)|Size|Description
 0C4|32|Name Giver
 0E4|32|Previous Master
 104|288|Unknown
+
+##Hunting Log
+Offset (Hex)|Size|Description
+------------|----|-----------
+00|8|Unknown
+08|32|Title of the quest
+28|28|Unknown (Time? Rare Reward? Size Record?)
+44|22|Unknown (First Character) (UTF-16 Name @00)
+5A|16|Second Hunter Name (UTF-16)
+6A|6|Second Hunter Terminator (90 D9 FF 0F 28 7E)
+70|16|Third Hunter Name (UTF-16)
+80|6|Third Hunter Terminator (90 D9 FF 0F 28 7E)
+86|16|Fourth Hunter Name (UTF-16)
+96|6|Fourth Hunter Terminator (90\|00 D9\|00 FF 0F 28 7E)
+9C|1|First Hunter Weapon Type
+9D|1|Second Hunter Weapon Type
+9E|1|Third Hunter Weapon Type
+9F|1|Fourth Hunter Weapon Type
+
