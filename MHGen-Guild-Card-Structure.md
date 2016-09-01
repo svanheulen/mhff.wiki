@@ -56,7 +56,7 @@ Offset (Hex)|Size|Description
 07E|2|Learned Skill "RNG"
 080|4|Original owner's ID (first half of Guild Card ID)
 084|3|Forte-specific ID (has no effect on legality)
-087|1|Palico ID (seems to be always 0)
+087|1|Palico ID (always 0?)
 088|60|Greeting
 0C4|32|Name Giver
 0E4|32|Previous Master
