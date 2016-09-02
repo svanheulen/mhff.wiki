@@ -1,7 +1,18 @@
 ##Guild Card
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|36|Unknown (UTF-16 Name @0000)
+0000|20|Name (UTF-16)
+0014|4|Unknown
+0018|1|Weapon type
+0019|1|Voice
+001A|1|Eye color
+001B|1|Clothing
+001C|1|Gender
+001D|1|Hunting style
+001E|1|Hairstyle
+001F|1|Face
+0020|1|Features
+0021|3|Unknown
 0024|4|Chest armor pigment
 0028|4|Arms armor pigment
 002C|4|Waist armor pigment
