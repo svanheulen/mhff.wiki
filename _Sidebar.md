@@ -1,3 +1,6 @@
+* Monster Hunter XX
+  * RomFS
+    * [Quest](MHXX-rQuestData-Format)
 * Monster Hunter Generations
   * Extra Data
     * [system](MHGen-system-Format)
@@ -16,6 +19,7 @@
     * [Material](MH4U-rMaterial-Format)
     * [Texture](MH4U-rTexture-Format)
   * DLC
+    * [Key Negotiation](MHX-DLC-Key-Negotiation)
     * Encryption
 * Monster Hunter 4 Ultimate
   * User Save Data
