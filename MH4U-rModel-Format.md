@@ -1,4 +1,5 @@
-##Header
+## Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Magic
@@ -30,9 +31,10 @@ Offset (Hex)|Size|Description
 006C|4|Unknown (float, overwritten with 0.0)
 0070|16|Unknown
 
-##Joints
+## Joints
 
-###Section 1
+### Section 1
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1|Unknown
@@ -45,7 +47,8 @@ Offset (Hex)|Size|Description
 0010|4|Unknown
 0014|4|Unknown
 
-###Section 2
+### Section 2
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown
@@ -65,7 +68,8 @@ Offset (Hex)|Size|Description
 0038|4|Unknown
 003C|4|Unknown
 
-###Section 3
+### Section 3
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown
@@ -85,30 +89,35 @@ Offset (Hex)|Size|Description
 0038|4|Unknown
 003C|4|Unknown
 
-###Section 4
+### Section 4
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|256|Unkown
 
-###Joint Envelopes
+### Joint Envelopes
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown count
 0004|24|Unknown
 
-##Unknowns
+## Unknowns
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|32|Unknown
 
-##Materials
+## Materials
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|128|Name (ASCII string)
 
 ##Primitives
 
-###Section 1
+### Section 1
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|2|Unknown (bit 2 and 8)
@@ -130,12 +139,14 @@ Offset (Hex)|Size|Description
 0028|4|Unknown
 002C|4|Unknown
 
-###Section 2
+### Section 2
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Count of section 3 entries
 
-###Section 3
+### Section 3
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|144|Unknown

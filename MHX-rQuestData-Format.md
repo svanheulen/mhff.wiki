@@ -1,4 +1,5 @@
-##Header
+## Header
+
 **Note: Descriptions with a question mark are the ones given in the game's code but not entirely helpful**
 
 Offset (Hex)|Size|Description
@@ -128,7 +129,8 @@ Offset (Hex)|Size|Description
 04F0|68|[File reference](#file-reference) to [supply box](MHX-rSupplyList-Format)
 0534|4|Special permit count
 
-##Quest ID
+## Quest ID
+
 If you convert the quest ID to a decimal number it will be in this format `ABCDDEE`
 
 Section|Description
@@ -139,7 +141,8 @@ C|Type (0 = offline, 1 = online, 2 = arena, 3 = training, 4 = special permit)
 DD|Star or special permit monster
 EE|Quest number or special permit level
 
-##Boss monster
+## Boss monster
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|4|Type
@@ -154,7 +157,8 @@ Offset (Hex)|Size|Description
 013|1|Scale table
 014|1|Stamina table
 
-##File Reference
+## File Reference
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|File type code

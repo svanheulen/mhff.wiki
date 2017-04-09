@@ -1,4 +1,5 @@
-##Guild Card
+## Guild Card
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|20|Name (UTF-16)
@@ -47,7 +48,8 @@ Offset (Hex)|Size|Description
 1108|200|Arena Quest best time data (4 bytes per entry, 5 entries per quest, 10 quests)
 11d0|648|Unknown
 
-##Palico
+## Palico
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|36|Unknown (UTF-16 Name @000)
@@ -75,7 +77,8 @@ Offset (Hex)|Size|Description
 0E4|32|Previous Master
 104|288|Unknown
 
-##Hunting Log
+## Hunting Log
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 00|8|Unknown

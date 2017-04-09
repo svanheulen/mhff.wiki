@@ -1,4 +1,5 @@
-##Header
+## Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Magic
@@ -8,17 +9,20 @@ Offset (Hex)|Size|Description
 000D|1|[Color type](#pixel-data)
 000E|2|Unknown (bits 0-12), padding (13-15)
 
-##Cube Map Data
+## Cube Map Data
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|108|Unknown
 
-##Texture Offsets
+## Texture Offsets
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to [pixel data](#pixel-data)
 
-##Pixel Data
+## Pixel Data
+
 Color Type|Description
 ----------|-----------
 01|16 bits per pixel, 4444 ABGR

@@ -1,4 +1,5 @@
-##Header
+## Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Magic (float, 1.0)
@@ -7,7 +8,8 @@ Offset (Hex)|Size|Description
 ...|...|...
 00A4|4|[Supply](#item) box slot 40
 
-##Item
+## Item
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|2|Item ID

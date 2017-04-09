@@ -1,4 +1,5 @@
-##Weapons
+## Weapons
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1 |Equipment Type
@@ -10,7 +11,8 @@ Offset (Hex)|Size|Description
 000A|2 |Decoration 3
 000C|24|Unknown
 
-##Insect Glaive
+## Insect Glaive
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1 |Equipment Type
@@ -42,7 +44,8 @@ Offset (Hex)|Size|Description
 0020|1 |Dragon EXP
 0021|3 |Unknown
 
-##Armor
+## Armor
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1 |Equipment Type
@@ -54,7 +57,8 @@ Offset (Hex)|Size|Description
 000A|2 |Decoration 3
 000C|24|Unknown
 
-##Talismans
+## Talismans
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1 |Equipment Type
@@ -74,9 +78,11 @@ Offset (Hex)|Size|Description
 0014|10|Unknown
 
 
-##Palico Equipment
+## Palico Equipment
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1 |Equipment Type
 0001|2 |Equipment ID
 0003|33|Unknown
+

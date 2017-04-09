@@ -1,5 +1,7 @@
-##Structure of "userN" Files
-###Character Section
+## Structure of "userN" Files
+
+### Character Section
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 00000|24|Name
@@ -91,7 +93,8 @@ Offset (Hex)|Size|Description
 12428|232|Reserve [Palico](#palico) 50
 12510|240|Unknown
 
-###Guild Card Section
+### Guild Card Section
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 12600|1|Unknown (crown?)
@@ -174,17 +177,20 @@ Offset (Hex)|Size|Description
 13771|1|Unknown (determines if greeting is 0x36 or 0x7e bytes long)
 13772|142|Unknown
 
-###StreetPass Palico Section
+### StreetPass Palico Section
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 13800|192|Palico
 
-###StreetPass Guild Quest Section
+### StreetPass Guild Quest Section
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 138C0|304|[Guild quest](MH4U-Guild-Quest-Structure)
 
-##Palico
+## Palico
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|24|Name
@@ -230,7 +236,8 @@ Offset (Hex)|Size|Description
 0B8|24|Former master name
 0D0|24|Unknown
 
-##Hunter's Journal
+## Hunter's Journal
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|1|Day
@@ -238,7 +245,8 @@ Offset (Hex)|Size|Description
 002|2|Year
 ...|...|...
 
-##Monster Log
+## Monster Log
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|2|Kill count
@@ -247,7 +255,8 @@ Offset (Hex)|Size|Description
 006|2|Smallest size
 008|2|Crowns
 
-##Arena Log
+## Arena Log
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|4|Log 1
@@ -256,7 +265,8 @@ Offset (Hex)|Size|Description
 00C|4|Log 4
 010|4|Log 5
 
-##Guild Card Palico
+## Guild Card Palico
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|24|Name

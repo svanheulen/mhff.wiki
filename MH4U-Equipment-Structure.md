@@ -1,6 +1,7 @@
 Equipment structures are 28 bytes long and are used in Challenge Quests and Save Data.
 
-##Weapons
+## Weapons
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1|Equipment type (0x07=great sword, 0x08=sword and shield, 0x09=hammer...)
@@ -28,7 +29,8 @@ Offset (Hex)|Size|Description
 001A|1|Kinsect ice growth
 001B|1|Kinsect dragon growth
 
-##Armor
+## Armor
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1|Equipment type (0x01=chest, 0x02=arms, 0x03=waist, 0x04=legs, 0x05=head)
@@ -47,7 +49,8 @@ Offset (Hex)|Size|Description
 0013|1|Color mode (0x00=default, 0x40=custom, 0x80=rainbow)
 0014|8|Unknown
 
-##Talismans
+## Talismans
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1|Equipment type (0x06=talisman)

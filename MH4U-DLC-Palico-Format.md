@@ -1,4 +1,5 @@
-##OTB Header
+## OTB Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown
@@ -33,7 +34,8 @@ Offset (Hex)|Size|Description
 0023|1|Terminator (0xFF)
 0024|4|Offsets to Text
 
-##Text
+## Text
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Offset to owner string

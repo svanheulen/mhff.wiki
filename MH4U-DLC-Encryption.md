@@ -1,8 +1,10 @@
-##User Agent
+## User Agent
+
 The Monster Hunter 4 Ultimate DLC servers will only service requests that have
 `Capcom Browser Services for MonsterHunter_4G` as the `User-Agent` HTTP header.
 
-##Obtaining Encryption Key
+## Obtaining Encryption Key
+
 To obtain the encryption key used for all the DLC pages and files you first
 need to send a special code to the `login.cgi` page. Each region has a slightly
 different URL but for the USA version of the game it will be:
@@ -16,7 +18,8 @@ current code can be read from the game's memory.
 The server will respond with the Blowfish encryption key used for all the DLC
 pages and file and also the base URL for accessing the DLC pages.
 
-##Encrypted File Format
+## Encrypted File Format
+
 The first 4 bytes of an encrypted page or file, from the DLC website, is the
 size of the decrypted data in big-endian format. The remaining part of the file
 is the Blowfish encrypted data.

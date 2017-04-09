@@ -1,4 +1,5 @@
-##Header
+## Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Magic (float, 1.0)

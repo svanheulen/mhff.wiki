@@ -1,4 +1,5 @@
-##Guild Quest Header
+## Guild Quest Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|24|Original owner name
@@ -11,7 +12,8 @@ Offset (Hex)|Size|Description
 026|1|Armor series bias (0x00-0x05=original 0x06-0x0B=tri 0x0C-0x11=freedom)
 027|1|Armor type bias (0x00=chest 0x01=arms 0x02=waist 0x03=legs 0x04=head)
 
-##Guild Quest and Expedition Body
+## Guild Quest and Expedition Body
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 028|40|[Large monster](#large-monster) 1
@@ -39,7 +41,8 @@ Offset (Hex)|Size|Description
 12E|1|Large monster 4 frenzy
 12F|1|Large monster 5 frenzy
 
-##Large Monster
+## Large Monster
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|1|Monster ID
@@ -47,14 +50,16 @@ Offset (Hex)|Size|Description
 009|1|Monster spawn area
 00A|30|Unknown
 
-##Large Monster Areas
+## Large Monster Areas
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|1|Large monster other area
 001|1|Large monster sleep area
 002|5|Large monster spawn subareas
 
-##Area
+## Area
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 001|1|Map ID

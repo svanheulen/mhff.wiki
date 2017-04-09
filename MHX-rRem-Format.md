@@ -1,4 +1,5 @@
-##Header
+## Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Magic (float, 1.0)
@@ -10,13 +11,15 @@ Offset (Hex)|Size|Description
 ...|...|...
 00B4|4|[Reward](#item) box slot 40
 
-##Flag
+## Flag
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1|Flag ID
 0001|1|Count
 
-##Item
+## Item
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|2|Item ID

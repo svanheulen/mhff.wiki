@@ -1,4 +1,5 @@
-##Header
+## Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 00000|4|Unknown
@@ -12,7 +13,8 @@ Offset (Hex)|Size|Description
 00014|4|Offset to second [character](#character)
 00018|4|Offset to third [character](#character)
 
-##Character
+## Character
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 00000|32|Name
@@ -257,10 +259,12 @@ EB30E|60|Automatic shout out 1
 EB4EE|60|Automatic shout out 9
 EB52A|2|Unknown
 
-##Items
+## Items
+
 Item lists are bit packed with each item being 18 bits long. The 11 low bits are the item ID and the 7 high bits are the item count.
 
-##Shop
+## Shop
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|4|Unknown
@@ -268,7 +272,8 @@ Offset (Hex)|Size|Description
 014|4|Unknown
 018|16|New weapons/armor/items (bit field, 0 = old, 1 = new)
 
-##Crafted Armor Shop
+## Crafted Armor Shop
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|4|Unknown
@@ -276,7 +281,8 @@ Offset (Hex)|Size|Description
 0C4|4|Unknown
 0C8|192|New crafted armor (bit field, 2 low bits of each nibble, 0 = old, 1 = new)
 
-##Palico Shop
+## Palico Shop
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|4|Unknown
@@ -284,7 +290,8 @@ Offset (Hex)|Size|Description
 034|4|Unknown
 038|48|New palico weapons/armor (bit field, 0 = old, 1 = new)
 
-##DLC
+## DLC
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 00000|52|Unknown
@@ -307,7 +314,8 @@ B35D4|2048|Challange quest 1 presets
 BCDD4|2048|Challange quest 20 presets
 BD5D4|2|Unknown
 
-##Palico
+## Palico
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 000|32|Name

@@ -1,4 +1,5 @@
-##Header
+## Header
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Magic
@@ -9,7 +10,8 @@ Offset (Hex)|Size|Description
 0014|4|Offset to first part
 0018|4|Offset to second part
 
-##Section 1
+## Section 1
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|File type
@@ -31,7 +33,8 @@ Offset (Hex)|Size|Description
 0024|4|Unknown (float)
 0028|36|Unknown (unused)
 
-##Section 2
+## Section 2
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown (5BF7B0)
@@ -50,20 +53,23 @@ Offset (Hex)|Size|Description
 0034|4|Unknown offset 1
 0038|4|Unknown offset 2
 
-###Unknown 1
+### Unknown 1
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown switch 6 cases ((bits 0-19 | result 0008 << 20) & 0xF)
 0004|4|Unknown (BFC404)
 0008|4|Unknown (BFC404)
 
-###Unknown 2
+### Unknown 2
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown count
 0004|4x?|Unknown offsets 3 (from Unknown 2)
 
-###Unknown 3
+### Unknown 3
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 ...|...|...
@@ -72,12 +78,14 @@ Offset (Hex)|Size|Description
 000C|4|???
 0010|4x?|Unknown offset 5 (from Unknown 2)
 
-###Unknown 4
+### Unknown 4
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4x?|Unknown (BFC404)
 
-###Unknown 5
+### Unknown 5
+
 Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|4|Unknown (BFC404)
