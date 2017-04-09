@@ -186,7 +186,7 @@ Offset (Hex)|Size|Description
 04375|84|Unknown
 043C7|2|Monster Captures 1
 ...|...|...
-04453|2|Monster Captures 71 
+04453|2|Monster Captures 71
 04455|52|Unknown
 044A7|2|Monster small Crown 1
 044A9|2|Monster large crown 1
