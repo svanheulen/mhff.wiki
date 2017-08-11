@@ -299,10 +299,11 @@ Offset (Hex)|Size|Description
 00038|16|Event quest bitfield
 00048|4|Unknown
 0004C|104|Item pack 1
-000B4|5600|Unknown (more item packs)
-01694|252|Palico 1
 ...|...|...
-044D8|252|Palico 48
+01434|104|Item pack 50
+0149C|252|Palico 1
+...|...|...
+044D8|252|Palico 50
 045D4|5120|Event quest 1
 ...|...|...
 991D4|5120|Event quest 120
